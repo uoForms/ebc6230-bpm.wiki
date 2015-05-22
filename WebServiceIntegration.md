@@ -1,7 +1,7 @@
 # This describes how to integrate web services in BPM
 
 
-[Back to Table of Contents](TableOfContents.md)
+[Back to Table of Contents](TableOfContents)
 
 ## Integrating web services ##
 
