@@ -1,5 +1,3 @@
-[Back to Table of Contents](TableOfContents.md)
-
 ## Assignment 2 ##
 
 This assignment is in continuation of Assignment 1. You are expected to improve Assignment 1 by addressing the following requirements-
@@ -60,7 +58,7 @@ This operation will fetch the record that is written to DB on manager's approval
 
 
 ### Process Walkthrough ###
-[Assignment 2 Process Walkthrough](assignment2_processwalkthrough.md)
+[Assignment 2 Process Walkthrough](assignment2_processwalkthrough)
 
 
 ### Deliverable ###
@@ -74,12 +72,12 @@ Kindly email the TA cc'ing professor the following details on completion of the 
 
 ### Related tutorials ###
 
-[Tutorial: Creating and Using Business Objects in a Business Process](TutorialBusinessObject.md)
+[Tutorial: Creating and Using Business Objects in a Business Process](TutorialBusinessObject)
 
-[Tutorial: Using a Webservice (WSDL)](WebServiceIntegration.md)
+[Tutorial: Using a Webservice (WSDL)](WebServiceIntegration)
 
-[Tutorial: Create a list view on the coach from variables](ListView.md)
+[Tutorial: Create a list view on the coach from variables](ListView)
 
-[Tutorial: Multiple Selection of Items](SingleAndMultiSelect.md)
+[Tutorial: Multiple Selection of Items](SingleAndMultiSelect)
 
-[Tutorial: Decision Gateway](Tutorial_DecisionGateway.md)
+[Tutorial: Decision Gateway](Tutorial_DecisionGateway)
