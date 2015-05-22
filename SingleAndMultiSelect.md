@@ -1,7 +1,5 @@
 #This page explains how to control single and multiple selection of item(s) in a coach.
 
-[Back to Table of Contents](TableOfContents.md)
-
 # Introduction #
 
 Multiple Selection allows the user to select more than 1 item in the selection item list.
