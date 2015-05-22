@@ -1,7 +1,5 @@
 # Introduction to basic Business Process Modeling concepts using IBM BPM.
 
-[Back to Table of Contents](TableOfContents.md)
-
 ## Introduction ##
 
 IBM BPM v8.5.5 is a comprehensive BPM offering that enables companies to continually improve their end-to-end business processes. With BPM, teams can build, manage, and optimize process applications that orchestrate human collaboration and system interactions.
