@@ -1,7 +1,5 @@
 #Project.
 
-[Back to Table of Contents](TableOfContents.md)
-
 # Project: Rare Books Collection #
 
 Use the IBM Process Designer to design a business model for Borrow process from Rare Books Collection.
@@ -115,7 +113,7 @@ Above operations are the must-use operations, which means you should use all the
 
 
 > ## User Story Walk Through with Screenshots ##
-[Process WalkThrough & User Story](RareBooksCollectionProcessWalkthrough.md)
+[Process WalkThrough & User Story](RareBooksCollectionProcessWalkthrough)
 
 
 > ## What Web service operations to call when? ##
@@ -139,14 +137,14 @@ Above operations are the must-use operations, which means you should use all the
 
 ## Related Tutorials ##
 
-  * [Tutorial: A Simple Human Service Coach](SimpleCoach.md)
-  * [Tutorial: Binding Variables to coach components](VariableBinding.md)
-  * [Tutorial: Decision Gateway](Tutorial_DecisionGateway.md)
-  * [Tutorial: Using Calculator Webservice](WebServiceIntegration.md)
-  * [Tutorial: Using the created Data Source in Process Designer](Using_DataSource_In_IBM_BPM_Process_Designer.md)
-  * [Tutorial: Creating and Using Business Objects in a Business Process](TutorialBusinessObject.md)
-  * [Tutorial: Create a list view on the coach from variables](ListView.md)
-  * [Tutorial: Sub-Process](TutorialSubprocesses.md)
-  * [Tutorial: Linked Process](TutorialLinkedProcess.md)
-  * [Tutorial: Making Process Variables' value visible in the Process Portal](ProcessVariablesVisibleInPortal.md)
-  * [Tutorial: Timer Event](TimerEvent.md)
+  * [Tutorial: A Simple Human Service Coach](SimpleCoach)
+  * [Tutorial: Binding Variables to coach components](VariableBinding)
+  * [Tutorial: Decision Gateway](Tutorial_DecisionGateway)
+  * [Tutorial: Using Calculator Webservice](WebServiceIntegration)
+  * [Tutorial: Using the created Data Source in Process Designer](Using_DataSource_In_IBM_BPM_Process_Designer)
+  * [Tutorial: Creating and Using Business Objects in a Business Process](TutorialBusinessObject)
+  * [Tutorial: Create a list view on the coach from variables](ListView)
+  * [Tutorial: Sub-Process](TutorialSubprocesses)
+  * [Tutorial: Linked Process](TutorialLinkedProcess)
+  * [Tutorial: Making Process Variables' value visible in the Process Portal](ProcessVariablesVisibleInPortal)
+  * [Tutorial: Timer Event](TimerEvent)
