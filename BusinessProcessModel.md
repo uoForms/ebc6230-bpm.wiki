@@ -1,6 +1,6 @@
 # This page speaks about Business Process Definition (BPD)in IBM BPM
 
-[Back to Table of Contents](TableOfContents.md)
+[Back to Table of Contents](TableOfContents)
 
 # Business Process Model #
   * BPD describes the model of the business process workflow and captures the initial design of the business solution.
@@ -116,7 +116,7 @@ This is used to label different parts of a process diagram. It can even be used 
 
 
 ## Related Tutorials ##
-[A Simple Business Process Definition](SimpleBPD.md)
+[A Simple Business Process Definition](SimpleBPD)
 
 
 ## Some useful links related to BPD ##
