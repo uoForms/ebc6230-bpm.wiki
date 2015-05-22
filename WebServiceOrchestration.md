@@ -1,7 +1,5 @@
 #Web Service Orchestration.
 
-[Back to Table of Contents](TableOfContents)
-
 # Web Service #
 A Web Service represent a software approach that uses composable services to build distributed applications in a distributed heterogeneous system.
 
