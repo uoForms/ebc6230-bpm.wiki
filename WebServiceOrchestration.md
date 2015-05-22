@@ -1,6 +1,6 @@
 #Web Service Orchestration.
 
-[Back to Table of Contents](TableOfContents.md)
+[Back to Table of Contents](TableOfContents)
 
 # Web Service #
 A Web Service represent a software approach that uses composable services to build distributed applications in a distributed heterogeneous system.
@@ -64,4 +64,4 @@ Any parameters defined as output on the IBPM Service will be returned as paramet
 
 
 # Tutorials #
-[Tutorial: Using Calculator Webservice](WebServiceIntegration.md)
+[Tutorial: Using Calculator Webservice](WebServiceIntegration)
