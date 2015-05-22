@@ -1,6 +1,6 @@
 #This tutorial explains how to create participant groups and how they can be assigned to swim lanes.
 
-[Back to Table of Contents](TableOfContents.md)
+[Back to Table of Contents](TableOfContents)
 
 
 # Introduction #
