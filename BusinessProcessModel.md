@@ -1,7 +1,5 @@
 # This page speaks about Business Process Definition (BPD)in IBM BPM
 
-[Back to Table of Contents](TableOfContents)
-
 # Business Process Model #
   * BPD describes the model of the business process workflow and captures the initial design of the business solution.
   * Business Process Definition (BPD) is the core of  BPM solution.
