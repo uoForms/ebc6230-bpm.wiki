@@ -1,6 +1,4 @@
-[Back to Table of Contents](TableOfContents.md)
-
-#summary One-sentence summary of this page.
+[Back to Table of Contents](TableOfContents)
 
 # Tutorial for Complex Business Object #
 
