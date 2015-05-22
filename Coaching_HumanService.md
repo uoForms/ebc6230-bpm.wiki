@@ -1,6 +1,6 @@
 #This page explains what a 'Human Coach' is in IBM BPM
 
-[Back to Table of Contents](TableOfContents.md)
+[Back to Table of Contents](TableOfContents)
 
 ## Coaches ##
 
@@ -40,4 +40,4 @@ Modelling services that contain coaches involves working in 'Coach Designer', wh
 ![http://i.imgur.com/KtdwPef.jpg](http://i.imgur.com/KtdwPef.jpg)
 
 ## Tutorials ##
-[A Simple Human Service Coach](SimpleCoach.md)
+[A Simple Human Service Coach](SimpleCoach)
