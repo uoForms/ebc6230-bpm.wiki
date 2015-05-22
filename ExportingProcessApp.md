@@ -1,6 +1,6 @@
 #This page explains how to take a back-up of a project
 
-[Back to Table of Contents](TableOfContents.md)
+[Back to Table of Contents](TableOfContents)
 
 # Exporting Process Application #
 
