@@ -1,4 +1,4 @@
-[Back to Table of Contents](TableOfContents.md)
+[Back to Table of Contents](TableOfContents)
 
 # uOttawa VPN Setup #
 
