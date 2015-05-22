@@ -11,7 +11,7 @@
 <li><a href="EBC6230_Users_names">EBC6230 Groups</a></li>
 <li><a href="uOttawa_VPN_SetUp">uOttawa VPN Setup</a></li>
 <li><a href="BlankScreen">Process Designer Shows Blank Process Center Page</a></li>
-<li><p><a href="IBM_BPM_855">IBM BPM v8.5.5 Process Designer Installation</a></p></li>
+<li><a href="IBM_BPM_855">IBM BPM v8.5.5 Process Designer Installation</a></li>
 <li><p>IBM BPM Concepts</p></li>
 
 <ul><li><a href="Introduction_to_Business_Process_Management">Business Process Management</a></li>
