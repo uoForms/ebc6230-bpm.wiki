@@ -1,7 +1,7 @@
 #This page explains how to use complex data type in IBM BPM
 
 
-[Back to Table of Contents](TableOfContents.md)
+[Back to Table of Contents](TableOfContents)
 
 
 # Complex Data Variables #
@@ -21,4 +21,4 @@ Eg2: 'StudentInformation' can be a business data . It can have related multiple 
 
 ## Tutorials ##
 
-[Creating and using complex data types](TutorialBusinessObject.md)
+[Creating and using complex data types](TutorialBusinessObject)
