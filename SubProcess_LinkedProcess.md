@@ -1,7 +1,7 @@
 ## Sub-Processes and Linked Processes ##
 
 
-[Back to Table of Contents](TableOfContents.md)
+[Back to Table of Contents](TableOfContents)
 
 
 # Sub-Process #
@@ -51,6 +51,6 @@ So here, both the team lead and the manager perform same set of activities to ap
 ![http://i.imgur.com/iXWQq9S.jpg](http://i.imgur.com/iXWQq9S.jpg)
 
 ### Tutorials ###
-[Tutorial-SubProcess](TutorialSubprocesses.md)
+[Tutorial-SubProcess](TutorialSubprocesses)
 
-[Tutorial-Linked Process](TutorialLinkedProcess.md)
+[Tutorial-Linked Process](TutorialLinkedProcess)
