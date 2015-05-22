@@ -1,7 +1,5 @@
 #This page explains how to view business process variables in the portal
 
-[Back to Table of Contents](TableOfContents.md)
-
 # Introduction #
 
 Business Process users interact with the system through human interfaces called coaches. User-specific interfaces are to be accessed from Process Portal.
