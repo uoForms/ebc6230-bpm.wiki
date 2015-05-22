@@ -1,8 +1,6 @@
 #This page describes expected business process solution screenshots.
 
-[Back to Table of Contents](TableOfContents.md)
-
-[Back to Assignment 1](assignment1.md)
+[Back to Assignment 1](assignment1)
 
 
 **Step 1** The clerk runs the process and should see the request form with fields- requestor name, requestor email address, material number, material description and unit price.
