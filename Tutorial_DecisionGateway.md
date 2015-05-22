@@ -1,8 +1,6 @@
 #This page explains how decision gateway can be used in constructing business processes.
 
 
-[Back to Table of Contents](TableOfContents)
-
 
 To start with, let us construct a simple business process flow.
 
