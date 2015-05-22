@@ -1,9 +1,6 @@
 #This page explains how the business solution can be debugged with inspector
 
 
-[Back to Table of Contents](TableOfContents)
-
-
 # Debugging with Inspector #
 
   * Inspector allows the process developer to run instance of the process on the Process Center Server.
