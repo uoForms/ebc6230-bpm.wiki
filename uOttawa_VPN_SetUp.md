@@ -1,4 +1,3 @@
-[Back to Table of Contents](TableOfContents)
 
 # uOttawa VPN Setup #
 
