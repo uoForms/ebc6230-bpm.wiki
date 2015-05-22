@@ -1,9 +1,5 @@
 ## Sub-Processes and Linked Processes ##
 
-
-[Back to Table of Contents](TableOfContents)
-
-
 # Sub-Process #
 
   * In a logical sequence, sub process is a set of activities making up a small process.
