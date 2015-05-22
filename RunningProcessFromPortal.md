@@ -1,6 +1,6 @@
 #This tutorial explains how to make a business process available in Process Portal. It also briefs the steps involved in running a process from Process Portal
 
-[Back to Table of Contents](TableOfContents.md)
+[Back to Table of Contents](TableOfContents)
 
 
 # Introduction #
@@ -53,4 +53,3 @@ Click on the activity to run it from portal. The interface associated with this 
 
 ![http://i.imgur.com/ADc8P05.jpg](http://i.imgur.com/ADc8P05.jpg)
 
-[Back to Table of Contents](TableOfContents.md)
