@@ -7,6 +7,7 @@
 <script type="text/javascript" src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML"></script>
 </head>
 <body><div class="container"><ul>
+<li><a href="Home">Home</a></li>
 <li><a href="projectSchedules">Project Schedules</a></li>
 <li><a href="EBC6230_Users_names">EBC6230 Groups</a></li>
 <li><a href="uOttawa_VPN_SetUp">uOttawa VPN Setup</a></li>
