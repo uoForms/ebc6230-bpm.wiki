@@ -1,7 +1,7 @@
 #This page explains what decision gateways in IBM BPM are.
 
 
-[Back to Table of Contents](TableOfContents.md)
+[Back to Table of Contents](TableOfContents)
 
 
 
@@ -64,4 +64,4 @@ Basic information about the different kinds of gateways are given below:
 
 
 ## Tutorial ##
-[Tutorial: Decision Gateway](Tutorial_DecisionGateway.md)
+[Tutorial: Decision Gateway](Tutorial_DecisionGateway)
