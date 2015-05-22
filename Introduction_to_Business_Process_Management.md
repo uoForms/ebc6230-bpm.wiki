@@ -1,6 +1,6 @@
 # Introducing BPM, terminologies and structure.
 
-[Back to Table of Contents](TableOfContents.md)
+[Back to Table of Contents](TableOfContents)
 
 ## Introduction ##
 
