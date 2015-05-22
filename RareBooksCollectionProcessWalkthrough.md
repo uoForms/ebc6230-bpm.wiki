@@ -1,8 +1,6 @@
 #Project: User Story and Process Walk Through
 
-[Back to Table of Contents](TableOfContents.md)
-
-[Project Description](Project_RareBooksCollection.md)
+[Project Description](Project_RareBooksCollection)
 
 The following screenshot describes the sample business process model constructed for Borrow process of Rare Books Collection
 ## High-Level Business Flow ##
