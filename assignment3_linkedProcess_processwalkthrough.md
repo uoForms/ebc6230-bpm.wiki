@@ -1,10 +1,8 @@
 #This page describes the process solution flow with screenshots
 
-[Back to Table of Contents](TableOfContents.md)
+[Back to Assignment 3](assignment3)
 
-[Back to Assignment 3](assignment3.md)
-
-[Back to Assignment3\_LinkedProcess](assignment3_LinkedProcess.md)
+[Back to Assignment3\_LinkedProcess](assignment3_LinkedProcess)
 
 Note: Screenshots of the process will remain same as Assignment 2.
 
