@@ -1,7 +1,7 @@
 #This page describes step-by-step process of debugging the business process created in process designer.
 
 
-[Back to Table of Contents](TableOfContents.md)
+[Back to Table of Contents](TableOfContents)
 
 
 ## Debugging a process ##
