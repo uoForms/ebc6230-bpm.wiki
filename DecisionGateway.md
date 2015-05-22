@@ -1,10 +1,6 @@
 #This page explains what decision gateways in IBM BPM are.
 
 
-[Back to Table of Contents](TableOfContents)
-
-
-
 # Decision Gateway #
   * Decision gateways in IBM Process Designer are used to direct the flow of tokens through an instance of a BPD.
 
