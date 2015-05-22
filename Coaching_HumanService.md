@@ -1,7 +1,5 @@
 #This page explains what a 'Human Coach' is in IBM BPM
 
-[Back to Table of Contents](TableOfContents)
-
 ## Coaches ##
 
   * Coaches are the user interfaces for human services. There are two types of user interfaces for human services: dashboards and task completion. To build either type of user interface for human services, you use Coaches.
