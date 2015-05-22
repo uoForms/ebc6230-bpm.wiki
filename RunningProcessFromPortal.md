@@ -1,7 +1,5 @@
 #This tutorial explains how to make a business process available in Process Portal. It also briefs the steps involved in running a process from Process Portal
 
-[Back to Table of Contents](TableOfContents)
-
 
 # Introduction #
 
