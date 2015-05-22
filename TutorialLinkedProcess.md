@@ -1,7 +1,5 @@
 #Linked Process Tutorial
 
-[Back to Table of Contents](TableOfContents)
-
 # Sample Linked Process #
 
 Here is a sample example of how linked process can be used in BPM Process Designer.
