@@ -1,7 +1,7 @@
 #This page explains how the business solution can be debugged with inspector
 
 
-[Back to Table of Contents](TableOfContents.md)
+[Back to Table of Contents](TableOfContents)
 
 
 # Debugging with Inspector #
