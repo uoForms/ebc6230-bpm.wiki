@@ -1,8 +1,6 @@
 #This page shows sample screenshots of assignment2 to-be solution.
 
-[Back to Table of Contents](TableOfContents.md)
-
-[Back to Assignment 2](assignment2.md)
+[Back to Assignment 2](assignment2)
 
 
 ### Prerequisite ###
