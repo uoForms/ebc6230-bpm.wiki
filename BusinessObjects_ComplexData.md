@@ -1,9 +1,5 @@
 #This page explains how to use complex data type in IBM BPM
 
-
-[Back to Table of Contents](TableOfContents)
-
-
 # Complex Data Variables #
 
   * Business objects(also called as Complex data variable) is used to present the business data in the business process.
