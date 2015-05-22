@@ -1,7 +1,5 @@
 #This page explains what variables are in BPM, how can they be bound to a coach and how they can be mapped in a process
 
-[Back to Table of Contents](TableOfContents)
-
 
 # Variables #
   * Variables represent the data, which provides business context to a running process.
