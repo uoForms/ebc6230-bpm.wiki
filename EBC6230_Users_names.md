@@ -1,6 +1,6 @@
 #List of Users' names
 
-[Table Of Contents](TableOfContents.md)
+[Table Of Contents](TableOfContents)
 
 
   * List of Groups
