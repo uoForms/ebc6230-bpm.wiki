@@ -1,9 +1,6 @@
 #SOA Documentation
 
 
-[Table Of Contents](TableOfContents.md)
-
-
 Following are the list of services that can be used in building Library Management business process-
 
 
