@@ -1,8 +1,5 @@
 #List View
 
-[Back to Table of Contents](TableOfContents.md)
-
-
 ## List View ##
 
 You can use the variables to create input or output texts on a coach. These can also be dragged as a set of variables and also used as a table which consists the list of all the variables shown as a listview.
