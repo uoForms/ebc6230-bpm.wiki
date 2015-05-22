@@ -1,4 +1,4 @@
-[Assignment 3](assignment3.md)
+[Back to Assignment 3](assignment3)
 
 # Assignment(3) Part(1) Subprocess #
 
@@ -38,8 +38,8 @@ Use subprocess concepts to encapsulate-
 
 
 ### Process Walkthrough ###
-[Assignment3 SubProcess Process Walkthrough](assignment3_subprocess_processwalkthrough.md)
+[Assignment3 SubProcess Process Walkthrough](assignment3_subprocess_processwalkthrough)
 
 
 ### Related Tutorials ###
-[Sub-Processes ](TutorialSubprocesses.md)
+[Sub-Processes ](TutorialSubprocesses)
