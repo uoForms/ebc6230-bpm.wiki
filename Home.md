@@ -1,4 +1,3 @@
-[Table Of Contents](TableOfContents)
 
 ## Lecture Room: 
 Winter Semester 2015 
