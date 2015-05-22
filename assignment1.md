@@ -1,5 +1,3 @@
-[Back to Table of Contents](TableOfContents.md)
-
 ## Assignment 1 ##
 
 Use the IBM Process Designer to Design, implement and run the Business Process of a purchasing approval.
@@ -13,7 +11,7 @@ The process should involve 2 participants- Clerk and Manager.
 
 
 ### Process Walkthrough ###
-[Assignment1 Process Walkthrough](assignment1_Processwalkthrough.md)
+[Assignment1 Process Walkthrough](assignment1_Processwalkthrough)
 
 
 ### Deliverable ###
@@ -26,12 +24,12 @@ Kindly email the TA cc'ing professor the following details on completion of the 
 
 ### Related tutorials ###
 
-[Tutorial: Creating Process Application in BPM Process Designer](Creating_Process_App.md)
+[Tutorial: Creating Process Application in BPM Process Designer](Creating_Process_App)
 
-[Tutorial: Creating Process/BPD inside Process App](creatingProcessApp.md)
+[Tutorial: Creating Process/BPD inside Process App](creatingProcessApp)
 
-[Tutorial: A Simple Human Service Coach](SimpleCoach.md)
+[Tutorial: A Simple Human Service Coach](SimpleCoach)
 
-[Tutorial: Binding Variables to coach components](VariableBinding.md)
+[Tutorial: Binding Variables to coach components](VariableBinding)
 
-[Tutorial: Making Process Variables' value visible in the Process Portal](ProcessVariablesVisibleInPortal.md)
+[Tutorial: Making Process Variables' value visible in the Process Portal](ProcessVariablesVisibleInPortal)
