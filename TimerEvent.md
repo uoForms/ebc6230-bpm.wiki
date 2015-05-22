@@ -1,7 +1,5 @@
 #This page explains how to create and use timer events
 
-[Back to Table of Contents](TableOfContents.md)
-
 
 # Introduction #
 
@@ -44,4 +42,3 @@ In the 'Implementation' section of this intermediate activity, Change the type t
 
 set the timer properties.
 as seen in the below screenshot, I'm saying the timer is going to start after the submitDetails activity and runs for a minute.
-[.md](.md)
