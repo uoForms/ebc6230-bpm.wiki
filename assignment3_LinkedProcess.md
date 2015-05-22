@@ -1,8 +1,6 @@
 # Assignment3 Linked Process
 
-[Back to Table of Contents](TableOfContents.md)
-
-[Back to Assignment 3](assignment3.md)
+[Back to Assignment 3](assignment3)
 
 
 # Assignment(3) Part(2) Linked Process #
@@ -66,8 +64,8 @@ _**User type: Manager**_
 
 Screenshots of business process flow can be seen here:
 
-[Assignment3 Linked-Process Walkthrough](assignment3_linkedProcess_processwalkthrough.md)
+[Assignment3 Linked-Process Walkthrough](assignment3_linkedProcess_processwalkthrough)
 
 
 ### Related tutorials ###
-[Linked Processes](TutorialLinkedProcess.md)
+[Linked Processes](TutorialLinkedProcess)
