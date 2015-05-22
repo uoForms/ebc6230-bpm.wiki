@@ -1,6 +1,6 @@
 #This page explains what variables are in BPM, how can they be bound to a coach and how they can be mapped in a process
 
-[Back to Table of Contents](TableOfContents.md)
+[Back to Table of Contents](TableOfContents)
 
 
 # Variables #
@@ -79,4 +79,4 @@ The data mapping can be on the main process level as well as the at the activity
 
 
 # Tutorials #
-[Create a listview on the coach from variables](ListView.md)
+[Create a listview on the coach from variables](ListView)
