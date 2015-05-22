@@ -1,6 +1,6 @@
 #Linked Process Tutorial
 
-[Back to Table of Contents](TableOfContents.md)
+[Back to Table of Contents](TableOfContents)
 
 # Sample Linked Process #
 
