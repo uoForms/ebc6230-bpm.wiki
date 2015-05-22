@@ -1,5 +1,3 @@
-[Back to Table of Contents](TableOfContents.md)
-
 ## Using the created Data Source in Process Designer ##
 
 ## Prior Steps: ##
