@@ -1,6 +1,5 @@
 #Blank Screen.
 
-[Back to Table of Contents](TableOfContents)
 
 ## Process Designer Shows Blank Process Center Page ##
 
