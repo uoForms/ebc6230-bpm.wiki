@@ -1,8 +1,6 @@
 #This wiki page describes how to create a first application/project in process designer after process designer is installed.
 
 
-[Back to Table of Contents](TableOfContents.md)
-
 
 # How to create a Process App? #
 **Step1:** Login to process designer by providing valid username and password.
