@@ -1,7 +1,5 @@
 #This page explains how to take a back-up of a project
 
-[Back to Table of Contents](TableOfContents)
-
 # Exporting Process Application #
 
 Export offers a way to keep a backup of the project. By exporting the process app, one will be saving a copy of the process app on one's local drive. Exporting a process app actually means exporting a snapshot of the selected process app.
