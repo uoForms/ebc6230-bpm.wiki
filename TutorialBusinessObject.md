@@ -1,5 +1,3 @@
-[Back to Table of Contents](TableOfContents)
-
 # Tutorial for Complex Business Object #
 
 This tutorial explains how complex data can be created and used in the business process.
