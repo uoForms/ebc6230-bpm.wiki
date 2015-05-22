@@ -1,7 +1,5 @@
 #This page explains how to create a process/BPD
 
-[Back to Table of Contents](TableOfContents.md)
-
 Follow the below steps to create your first BPD-
 
 **Step1:** Login to Process Designer providing valid username and password.
@@ -29,4 +27,3 @@ Following steps explain how to access the above created BPD-
 ![http://i.imgur.com/JiBPswA.jpg](http://i.imgur.com/JiBPswA.jpg)
 
 
-[Back to Table of Contents](TableOfContents.md)
