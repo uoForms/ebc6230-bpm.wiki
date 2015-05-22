@@ -1,7 +1,5 @@
 #Tutorial: Shows how to perform binding of variables
 
-[Back to Table of Contents](TableOfContents.md)
-
 
 In the previous tutorial, we have learnt how to create a human interface coach.
 
