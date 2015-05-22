@@ -1,7 +1,5 @@
 #Tutorial: How to create Human Service Coach
 
-[Back to Table of Contents](TableOfContents.md)
-
 ## Creation of Human Service coach ##
 The following tutorial explains how to create a Human Service with a simple Coach:
 
