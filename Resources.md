@@ -1,11 +1,5 @@
 #This page contains a list of resources that you may use for this course
 
-[Back to Table of Contents](TableOfContents.md)
-
-
-
-
-
 
   * Neil's book
 http://www.neilkolban.com/IBM/
