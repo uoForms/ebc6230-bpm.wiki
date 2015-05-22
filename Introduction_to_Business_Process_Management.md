@@ -1,7 +1,5 @@
 # Introducing BPM, terminologies and structure.
 
-[Back to Table of Contents](TableOfContents)
-
 ## Introduction ##
 
 Organizations constitute of complex processes which connect together for it to function. These processes need to evolve over the period of time to meet the changing requirements. Business Process Management is an approach of aligning these small processes to form an entire business or segregating an entire business into smaller and self contained processes.
