@@ -1,4 +1,4 @@
-[Back to Table of Contents](TableOfContents.md)
+[Back to Table of Contents](TableOfContents)
 
 ## Snapshot ##
 Snapshot captures the state of elements within business process app at a specific point in time.
