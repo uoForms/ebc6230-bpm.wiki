@@ -9,7 +9,7 @@ BPM gives the organizations an approach to efficiently evolve and optimize. BPM'
 
 ## BPM Life-Cycle ##
 
-![http://i.imgur.com/oMcCVZG.jpg](http://i.imgur.com/oMcCVZG.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/oMcCVZG.jpg)
 
 BPM follows a continuously evolving life-cycle.
 
