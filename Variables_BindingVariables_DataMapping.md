@@ -46,7 +46,7 @@ Variables can be defined with a qualifier of input, output or private.
 Sample variables used in the process is shown in the following screenshot:
 
 ## The following screenshot explains how variables can be used: ##
-![http://i.imgur.com/46WsKqP.jpg](http://i.imgur.com/46WsKqP.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/46WsKqP.jpg)
 
 
 ## Setting default values on variables ##
@@ -67,7 +67,7 @@ Sample variables used in the process is shown in the following screenshot:
 ## The following screenshot shows data mapping section: ##
 To map the variables to the current or next activity, we need to go to the data mapping section of the activity and add the respective variables to the input and output as shown here.
 
-![http://i.imgur.com/c5aYYXJ.jpg](http://i.imgur.com/c5aYYXJ.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/c5aYYXJ.jpg)
 
 ## Note1 ##
 The variables defined in the scope of the BPD do not have to have the same names as the actual parameters of the service implementation. However their data types should be compatible with each other.
