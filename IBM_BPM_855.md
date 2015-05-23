@@ -11,7 +11,7 @@ IBM BPM tool is a client-server architecture. You can use the client to access t
 To download the "IBM Process Designer.zip":
 
 **Step1:** Connect through UOttawa VPN. Follow this tutorial to download and connect to uottawa VPN at:
-[uOttawa VPN Setup](uOttawa_VPN_SetUp.md)
+[uOttawa VPN Setup](uOttawa_VPN_SetUp)
 
   * Then go to the Process Center page:
 http://bpm2.site.uottawa.ca:9081/ProcessCenter/login.jsp
@@ -29,7 +29,7 @@ You can download the process designer either by-
   * Clicking on "Download" seen on"Getting Started with IBM BPM Process Center 8.5.5.0" page.
 
 
-![http://i.imgur.com/KxkzbYF.png](http://i.imgur.com/KxkzbYF.png)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/KxkzbYF.png)
 
 The "IBM Process Designer.zip" zip will start downloading.
 This might take a few minutes.
@@ -59,14 +59,14 @@ Step2 may take a while - may be 10-15 minutes. So, wait patiently.
 Navigate to Start Menu, and search for 'IBM Process Designer 8.5' and launch the same.
 
 
-![http://i.imgur.com/LFnggBi.png](http://i.imgur.com/LFnggBi.png)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/LFnggBi.png)
 
 
 **Step4:** Provide valid username and password.(Same username and password that you used to download the designer from the process center.)
 Once launched, the IBPM PD will ask for authentication information with a userid/password pair. Click on 'Yes' to proceed to the Process Designer Welcome Page.
 
 
-![http://i.imgur.com/sW6nUu6.png](http://i.imgur.com/sW6nUu6.png)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/sW6nUu6.png)
 
 
 
