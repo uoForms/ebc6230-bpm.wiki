@@ -19,19 +19,19 @@ If you have other (non-Cisco) VPN or Hotspot shield software (like Connectify, H
   * Install using the vpnclient%5007.exe file using default options.
 
 **Note: Install VPN as administrator user. Right click on the the installer and run it as administrator**
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/uovpn1.png)
 
-![https://quickforms3.googlecode.com/svn/images/uovpn1.png](https://quickforms3.googlecode.com/svn/images/uovpn1.png)
-![https://quickforms3.googlecode.com/svn/images/uovpn2.png](https://quickforms3.googlecode.com/svn/images/uovpn2.png)
-![https://quickforms3.googlecode.com/svn/images/uovpn3.png](https://quickforms3.googlecode.com/svn/images/uovpn3.png)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/uovpn2.png)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/uovpn3.png)
 
   * Restart your computer when prompted to do so.
 
-![https://quickforms3.googlecode.com/svn/images/uovpn4.png](https://quickforms3.googlecode.com/svn/images/uovpn4.png)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/uovpn4.png)
 
   * Start the VPN client and click the connect button
 
-![https://quickforms3.googlecode.com/svn/images/uovpn5.png](https://quickforms3.googlecode.com/svn/images/uovpn5.png)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/uovpn5.png)
 
   * When prompted, use your student number and your Infoweb password in **UPPERCASE** to connect
 
-![https://quickforms3.googlecode.com/svn/images/uovpn6.png](https://quickforms3.googlecode.com/svn/images/uovpn6.png)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/uovpn6.png)
