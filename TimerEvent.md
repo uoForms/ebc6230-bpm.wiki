@@ -25,13 +25,13 @@ we will alter this process to put a wait between the student submitting the form
 
 
 Step 1: Create a user interface/human coach for the student as seen in the below screenshot:
-![http://i.imgur.com/HzEhyOq.jpg](http://i.imgur.com/HzEhyOq.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/HzEhyOq.jpg)
 
 Step 2: Create a user interface/human coach for the faculty as shown in the screenshot
-![http://i.imgur.com/65dRMIb.jpg](http://i.imgur.com/65dRMIb.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/65dRMIb.jpg)
 
 Step 3: Create a Business model as shown in the following screenshot
-![http://i.imgur.com/M3qtoKd.jpg](http://i.imgur.com/M3qtoKd.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/M3qtoKd.jpg)
 
 add an activity in the student lane and attach the human service created in Step1.
 
