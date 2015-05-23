@@ -6,7 +6,8 @@ You can use the variables to create input or output texts on a coach. These can 
 
 Consider the below case:
 
-![http://imgur.com/IwHDBhr.png](http://imgur.com/IwHDBhr.png)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/IwHDBhr.png)
+
 
 We see that the variables section on the right side has four listed variables naming softwareName, projectName, softwareUsedFor, employeeNumber. In order to view these variables and their respective data on the coach view, we have to drag the variable on the coach into any section and you would see the above list view.
 
