@@ -14,7 +14,7 @@
 
   * Each Coach View can also have a binding to a business object, CSS code to control its visual layout, and JavaScript to define its behaviour.
 
-![http://imgur.com/WOF2N2m.png](http://imgur.com/WOF2N2m.png)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/WOF2N2m.png)
 
   * Coach Views are reusable so you can create a library of common user interfaces and behavior. You can combine these common user interfaces to rapidly develop new Coaches.
 
@@ -35,7 +35,7 @@ Modelling services that contain coaches involves working in 'Coach Designer', wh
 
   * The following screenshot shows how a coach looks like in the designer and how the same looks like when run in the web browser:
 
-![http://i.imgur.com/KtdwPef.jpg](http://i.imgur.com/KtdwPef.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/KtdwPef.jpg)
 
 ## Tutorials ##
 [A Simple Human Service Coach](SimpleCoach)
