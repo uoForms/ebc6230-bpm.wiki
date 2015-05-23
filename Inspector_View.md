@@ -9,19 +9,19 @@
 The following images show the Inspector interface and each major functional area:
 
 ## Snapshot of running the process ##
-![http://i.imgur.com/tuIgtYF.jpg](http://i.imgur.com/tuIgtYF.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/tuIgtYF.jpg)
 
   * As seen in the screen shot, click on the 'run' button which is seen at the extreme  right corner.
   * This will take you to the Inspector View.
 
 ## Sanpshot of the Inspector View ##
-![http://i.imgur.com/BmpBAtw.jpg](http://i.imgur.com/BmpBAtw.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/BmpBAtw.jpg)
 
   * Select the created process instance. You will see the tasks on the right side of the Inspector window.
   * Select the current task and click on 'run' button to open the user-interface in the browser.
 
 ## Sanpshot of the inspector tab and description of the tab elements ##
-![http://i.imgur.com/urSZbJB.jpg](http://i.imgur.com/urSZbJB.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/urSZbJB.jpg)
 
   * In the top left we have the list of process instances.
 
