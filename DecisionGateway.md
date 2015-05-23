@@ -56,7 +56,8 @@ Basic information about the different kinds of gateways are given below:
   * All the assignments and projects are to be modeled using 'Exclusive Gateways'.
 
 ## Sample screenshot of Exclusive Decision gateway ##
-![http://i.imgur.com/9bJh8jm.jpg](http://i.imgur.com/9bJh8jm.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/9bJh8jm.jpg)
+
 
 
 ## Tutorial ##
