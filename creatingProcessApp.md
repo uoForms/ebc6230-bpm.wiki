@@ -12,7 +12,8 @@ On login, you will see a pallet on the left hand side of the page.
 **Step4:** Provide a name in the 'New Business Process Definition' dialog window and click on 'Finish'.
 
 
-![http://i.imgur.com/4YEtQPr.jpg](http://i.imgur.com/4YEtQPr.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/4YEtQPr.jpg)
+
 
 
 Following steps explain how to access the above created BPD-
@@ -23,7 +24,7 @@ Following steps explain how to access the above created BPD-
 
 **Step3:** Select the process app created in the previous step. Double click on the selected App. The selected app will now be loaded on the page.
 
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/JiBPswA.jpg)
 
-![http://i.imgur.com/JiBPswA.jpg](http://i.imgur.com/JiBPswA.jpg)
 
 
