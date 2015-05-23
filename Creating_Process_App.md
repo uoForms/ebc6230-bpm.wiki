@@ -19,4 +19,4 @@ Click on 'Open in Designer' seen next to the process app created to open that cr
 
 ## The following screenshot describes the steps involved in process app creation ##
 
-![http://i.imgur.com/A0YpUwi.jpg](http://i.imgur.com/A0YpUwi.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/A0YpUwi.jpg)
