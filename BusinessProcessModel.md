@@ -15,8 +15,7 @@
 
 #### A sample BPM Process showing BPDs ####
 
-![http://i.imgur.com/zs4FxBI.jpg](http://i.imgur.com/zs4FxBI.jpg)
-
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/zs4FxBI.jpg)
 
   * **Sequence Flow**
 It is the order in which BPM processes and services are executed.Sequence flow is constructed using sequence lines.
@@ -109,8 +108,8 @@ This is used to label different parts of a process diagram. It can even be used 
 
 ## Table explaining BPDs and their definitions ##
 
-![http://i.imgur.com/wK7lBA3.jpg](http://i.imgur.com/wK7lBA3.jpg)
-![http://i.imgur.com/dR955ty.jpg](http://i.imgur.com/dR955ty.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/wK7lBA3.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/dR955ty.jpg)
 
 
 ## Related Tutorials ##
