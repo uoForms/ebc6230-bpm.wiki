@@ -11,7 +11,8 @@ Step 1:
 Create a human coach as described in the [Tutorial: A Simple Human Service Coach](SimpleCoach.md) section.
 At this point, we will consider the coach that we created and try to map the variables in that coach.
   * Screenshot of the already prepared coach:
-![http://i.imgur.com/wy0LMkw.jpg](http://i.imgur.com/wy0LMkw.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/wy0LMkw.jpg)
+
 
 As seen here, the coach has only got the components. The components are not bound to any variables. Also, no variables are declared under 'Variables' tab.
 
@@ -33,7 +34,8 @@ Every field added in the coach should correspond to a variable of suitable type.
 Variables follow lower-camel case. The acronyms are written in upper case.
 
 At this stage, we have completed creation of input variables.
-![http://i.imgur.com/VPtpSMe.jpg](http://i.imgur.com/VPtpSMe.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/VPtpSMe.jpg)
+
 
 Step 3:
 Once the variables are added, the next step is to bind them to the suitable coach components.
@@ -42,7 +44,8 @@ Click on 'Select' against Binding column and select 'firstName' from the list.
 
 You will see that the variable is successfully bound to the coach field now.
 Repeat this for every other component in the coach.
-![http://i.imgur.com/Xg5QQcd.jpg](http://i.imgur.com/Xg5QQcd.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/Xg5QQcd.jpg)
+
 
 
 Step 4:
@@ -51,11 +54,13 @@ To ensure that the values entered/selected in the coach fields are properly mapp
 
 On the right corner of the coach view, you will see 'debug' button next to 'run' button. Click on 'debug' button. 'IBM BPM Service Debug' screen will be opened in the browser as seen in the following screenshot.
 'Step' button will step you over the next step sequentially. While the run button will take you to the interface directly without displaying the code-level details.
-![http://i.imgur.com/mQKsY4A.jpg](http://i.imgur.com/mQKsY4A.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/mQKsY4A.jpg)
+
 
 To debug, let us click on 'step' button. The user interface is the very next step and hence the user will be shown the interface. Provide valid inputs to the coach and click on submit button.
 As observed in the following screenshot, the debug mode screen now shows the variable values successfully.
 
-![http://i.imgur.com/QIhWpmZ.jpg](http://i.imgur.com/QIhWpmZ.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/QIhWpmZ.jpg)
+
 
 This ensures that the variable mapping is rightly performed.
