@@ -13,19 +13,22 @@ The following steps explain how process variable values can be made visible in t
   * Step1:
 Once the business process is constructed, choose the variables that needs to be visible in the process portal to the users.
 In the below screenshot, I have considered a Rare Books Borrow Process to demonstrate this activity.
-![http://i.imgur.com/M49shUy.jpg](http://i.imgur.com/M49shUy.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/M49shUy.jpg)
+
 
 The variable at this process level is shown in the below screenshot. And I have selected userName to appear in the process portal.
 So, select the 'userName' variable and check the checkbox 'Visible in Process Portal' under 'Business Data' option as shown below:
 Also, provide a alias name. This name will be displayed in the process portal.
-![http://i.imgur.com/A5d4XUl.jpg](http://i.imgur.com/A5d4XUl.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/A5d4XUl.jpg)
 
-![http://i.imgur.com/yU9AkZ4.jpg](http://i.imgur.com/yU9AkZ4.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/yU9AkZ4.jpg)
+
 
 
   * Step2:
 Run the business process from the portal and view the changes.
-![http://i.imgur.com/Wf5kfY9.jpg](http://i.imgur.com/Wf5kfY9.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/Wf5kfY9.jpg)
+
 
 
 
