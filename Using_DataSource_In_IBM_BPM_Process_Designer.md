@@ -9,16 +9,15 @@ Once these two above steps are performed and Data Source is ready to be used, fo
 (a)	Create a General System Service. This option is available under Implementation
 
 
-
-![http://i.imgur.com/sz8eXFu.jpg](http://i.imgur.com/sz8eXFu.jpg)
-
-
-
-![http://i.imgur.com/IDGw2yD.jpg](http://i.imgur.com/IDGw2yD.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/sz8eXFu.jpg)
 
 
 
-![http://i.imgur.com/XqYtZED.jpg](http://i.imgur.com/XqYtZED.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/IDGw2yD.jpg)
+
+
+
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/XqYtZED.jpg)
 
 
 
@@ -28,11 +27,10 @@ Once these two above steps are performed and Data Source is ready to be used, fo
 
 
 
-![http://i.imgur.com/F2q1Isv.jpg](http://i.imgur.com/F2q1Isv.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/F2q1Isv.jpg)
 
 
-
-![http://i.imgur.com/RcErUR4.jpg](http://i.imgur.com/RcErUR4.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/RcErUR4.jpg)
 
 
 
@@ -49,35 +47,31 @@ DataSourceName:"jdbc/bpmtest"
 Create variables suitably:
 
 
-
-![http://i.imgur.com/G29JQ5Z.jpg](http://i.imgur.com/G29JQ5Z.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/G29JQ5Z.jpg)
 
 
 Initialize the String value to map properly with the XMLElement.
 
-![http://imgur.com/fm3Qpjc.png](http://imgur.com/fm3Qpjc.png)
-
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/fm3Qpjc.png)
 
 Map this result XMLElement variable in the Propery section as seen below:
 
 
 
-![http://i.imgur.com/wsQr4iL.jpg](http://i.imgur.com/wsQr4iL.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/wsQr4iL.jpg)
 
 
 
 (c)	Run the process in the debug mode to step through the code: Select ‘Debug’ option which is right next to the ‘Run’ button as seen in the above screenshot.
 
 
-
-![http://i.imgur.com/aUdpc2f.jpg](http://i.imgur.com/aUdpc2f.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/aUdpc2f.jpg)
 
 
 
 Click on StepOver to traverse to the result:
 
-
-![http://i.imgur.com/eYa5ulV.jpg](http://i.imgur.com/eYa5ulV.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/eYa5ulV.jpg)
 
 
 
