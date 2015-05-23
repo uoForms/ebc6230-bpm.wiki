@@ -16,7 +16,7 @@ Create a local variable of list type and 'STRING' datatype.
   * Step 2:
 Create a human coach. Add a Server Script before the coach as shown in the below screenshot:
 
-![http://i.imgur.com/YQz1i4Y.jpg](http://i.imgur.com/YQz1i4Y.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/YQz1i4Y.jpg)
 
 In the implementation section, initialize the list variable as seen in the screenshot.
 
@@ -25,18 +25,18 @@ In the coach, create a vertical section. Drag and drop the list variable onto th
 Under 'Configuration' tab of the list variable, 'List Type' will show two items: Single Selection and Multiple Selection in the dropdown.
 Select 'Multiple Selection' as shown in the screenshot.
 
-![http://i.imgur.com/RxTb7Bm.jpg](http://i.imgur.com/RxTb7Bm.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/RxTb7Bm.jpg)
 
   * Step 4:
 Run the human service created.
 
-![http://i.imgur.com/nCMbqDm.jpg](http://i.imgur.com/nCMbqDm.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/nCMbqDm.jpg)
 
 As seen in the above screenshot, the user can select more than one list item.
 
 Change the List Type from 'Multiple Selection' to 'Single Selection' to view the difference.
 
-![http://i.imgur.com/8LQpqb3.jpg](http://i.imgur.com/8LQpqb3.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/8LQpqb3.jpg)
 
 As seen in the screenshot, 'Multiple Selection' shows checkbox against list items. But, single selection shows items as dropdowns allowing the user to make one and only selection at a time.
 
