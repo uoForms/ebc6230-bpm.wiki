@@ -19,7 +19,8 @@ Snapshots cannot be changed, as they are read-only.
 
 In Revision History, one can view the history(what changes are made by whom during the course action) and also previous snapshots.
 
-![http://i.imgur.com/frXm25m.png](http://i.imgur.com/frXm25m.png)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/frXm25m.png)
+
 
   * To create a new snapshot, click on 'Snapshot' seen on the top right corner of the process app/project (as shown in the screenshot)
 This will open 'Take Snapshot' popup window asking for new snapshot name and description of the new snapshot.
@@ -30,4 +31,5 @@ This will open 'Take Snapshot' popup window asking for new snapshot name and des
 
   * Once the snapshot is created, you should see the same under 'Revision History'.
 
-![http://i.imgur.com/8kjCNYy.png](http://i.imgur.com/8kjCNYy.png)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/8kjCNYy.png)
+
