@@ -12,7 +12,8 @@ The 'InventoryItem' can contain related items like: 'materialNumber', 'descripti
 Eg2: 'StudentInformation' can be a business data . It can have related multiple items like 'studentNumber', 'firstName', 'lastName', 'DOB', 'stream', ..etc..
 
 ## Sample screenshot of the complex data ##
-![http://i.imgur.com/WnpJsR4.jpg](http://i.imgur.com/WnpJsR4.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/WnpJsR4.jpg)
+
 
 
 ## Tutorials ##
