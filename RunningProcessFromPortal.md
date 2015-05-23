@@ -16,7 +16,7 @@ The following steps explain how to expose process to a user-
 
 From the Process tab, select the process. The process will open in the designer successfully as shown in the below screenshot.
 
-![http://i.imgur.com/zx5nAav.jpg](http://i.imgur.com/zx5nAav.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/zx5nAav.jpg)
 
 **Step 2:** From the Process Designer, Navigate to 'Overview' tab, seen on the top of the process designer screen. This will take you to Process Overview section that shows 5 major section- Common, Advanced, Work Schedule, Exposing, Team.
 
@@ -27,7 +27,7 @@ Click on Select and choose one of the user groups that you have created for the 
 
 These steps are illustrated in the below screenshot.
 
-![http://i.imgur.com/wFuXJSR.jpg](http://i.imgur.com/wFuXJSR.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/wFuXJSR.jpg)
 
 This way, you have now exposed this process to selected user group. Which means, the users in this attached user group can run the process and create it's instances.
 
@@ -42,12 +42,11 @@ So, Logging into Process Portal as student4 should display this process availabl
 
 Navigate to this URL: http://bpm2.site.uottawa.ca:9081/ProcessPortal. Log in to process portal providing the username and password. You must see the exposed process on the right hand side of the portal screen as shown in the below screenshot.
 
-![http://i.imgur.com/pdMnGLh.jpg](http://i.imgur.com/pdMnGLh.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/pdMnGLh.jpg)
 
 
 **Step 4:** Click on the process to create an instance of the process. The first activity will now be displayed in the worklist as shown in the following screenshot.
 
 Click on the activity to run it from portal. The interface associated with this activity will be loaded on the portal page, thus allowing the user to interact with the system through process portal
 
-![http://i.imgur.com/ADc8P05.jpg](http://i.imgur.com/ADc8P05.jpg)
-
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ADc8P05.jpg)
