@@ -28,7 +28,8 @@ IBPM BPM allow the designer to invoke the web services in two ways:
 In the IBPM PD, we can create an IBPM service that encapsulates the invocation of a Web Service. When this IBPM Service is called, the result is a call to the Web Service provider that the IBPM service is configured to call.
 To achieve this, select the _Implementation_ category in the Library and in the Create New menu, select _Integration Service_.
 
-> ![http://i.imgur.com/xoxh4n7.png](http://i.imgur.com/xoxh4n7.png)
+> ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/xoxh4n7.png)
+
 
 Once selected and named, an empty service diagram is shown.
 From the palette, a _Web Service Integration_ primitive can be dragged and dropped onto the canvas and wired into the flow.
@@ -38,7 +39,8 @@ The next step is to select the Web Service calling component on the canvas and e
 Several online websites offer free web services with different functionalities and capabilities.
 After selecting the web services, we insert the WSDL URI in the implementation tab of the _Web Service Integration_ properties.
 
-> ![http://i.imgur.com/JXtsWcl.png](http://i.imgur.com/JXtsWcl.png)
+> ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/JXtsWcl.png)
+
 
   * When the Discover button is pressed, a new dialog is presented. This allows you to enter a username/password combination if the access to the target URL is restricted.
   * When the View button is pressed, a new dialog is presented. This allows you to view the WSDL source form.
@@ -49,7 +51,8 @@ After selecting the web services, we insert the WSDL URI in the implementation t
 An inbound Web Service is the notion that a IBPM solution can "advertise" or "expose" itself as a Web Service allowing it to be called from an external Web Service caller or client.
 To construct an inbound Web Service definition, the selection can be made from the _Implementation_ category and selecting _Web Service_.
 
-> ![http://i.imgur.com/j6kkDpO.png](http://i.imgur.com/j6kkDpO.png)
+> ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/j6kkDpO.png)
+
 
 Once selected and named, the properties of the Web Service definition can be completed.
 In the Operations section, press Add for each operation that is desired to be exposed on the Web Service.
@@ -58,7 +61,8 @@ When deployed, a call to a named operation will result in the invocation of the 
 Any parameters defined as input on the IBPM Service will be exposed as parameters on the Web Service call.
 Any parameters defined as output on the IBPM Service will be returned as parameters on the Web Service call.
 
-> ![http://i.imgur.com/8L0iFTp.png](http://i.imgur.com/8L0iFTp.png)
+> ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/8L0iFTp.png)
+
 
 
 # Tutorials #
