@@ -20,4 +20,4 @@ The file will begin to export and you may choose a location on your drive to sav
 
 The following screenshot explains how an export of snapshot can be done.
 
-![http://i.imgur.com/vYwjR8d.png](http://i.imgur.com/vYwjR8d.png)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/vYwjR8d.png)
