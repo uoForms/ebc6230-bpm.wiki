@@ -36,12 +36,13 @@ The business process requirements are as follows:
 Business Object: LibraryItem
 Parameters:
 
-![http://i.imgur.com/1Uwtrsl.jpg](http://i.imgur.com/1Uwtrsl.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/1Uwtrsl.jpg)
+
 
 > 2. Create another business object having 11 parameters:
 Business Object: StudentDetails
 Parameters:
-![http://i.imgur.com/qwDxH9g.jpg](http://i.imgur.com/qwDxH9g.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/qwDxH9g.jpg)
 
 
 ## Provided: ##
