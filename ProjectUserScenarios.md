@@ -2,4 +2,4 @@
 
 
 ## User Scenarios ##
-![http://i.imgur.com/slU55Xm.jpg](http://i.imgur.com/slU55Xm.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/slU55Xm.jpg)
