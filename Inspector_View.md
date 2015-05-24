@@ -32,7 +32,7 @@ The following images show the Inspector interface and each major functional area
   * Entering a prefix or part of the name can dramatically reduce the number of items to be seen.
 
 ## Snapshot of the selected process instance area ##
-![http://i.imgur.com/LUfPcUl.jpg](http://i.imgur.com/LUfPcUl.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/LUfPcUl.jpg)
 
 ## Sanpashot and details on the Control buttons seen in the inspector ##
-![http://i.imgur.com/D8XuklJ.jpg](http://i.imgur.com/D8XuklJ.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/D8XuklJ.jpg)
