@@ -10,12 +10,14 @@ Screenshot of the altered model with linked process is shown below-
 
 ## Process model ##
 
-![http://i.imgur.com/46T2lvK.jpg](http://i.imgur.com/46T2lvK.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/46T2lvK.jpg)
+
 
 
 ## Linked Process ##
 
-![http://i.imgur.com/5EhBpRe.jpg](http://i.imgur.com/5EhBpRe.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/5EhBpRe.jpg)
+
 
 As seen in the above screenshots, service to get inventory items, browse inventory items activity, and request selected item activity are all part of separate process.
 
