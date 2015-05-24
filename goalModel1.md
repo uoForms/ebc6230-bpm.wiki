@@ -1,4 +1,3 @@
 Goal Model for Library Management
 
-
-![http://i.imgur.com/17bD7t8.jpg](http://i.imgur.com/17bD7t8.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/17bD7t8.jpg)
