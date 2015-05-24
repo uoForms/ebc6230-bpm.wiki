@@ -7,14 +7,15 @@
 
 He should then be able to fill in all the field entries and submit the request to the manager.
 
-![http://i.imgur.com/sMYcUIA.jpg](http://i.imgur.com/sMYcUIA.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/sMYcUIA.jpg)
 
 **Step 2:** The manager should be able to view all the details entered in the request form by the clerk. He should simply be able to submit the form.
 This is shown in the following screenshot-
 
-![http://i.imgur.com/svBhegc.jpg](http://i.imgur.com/svBhegc.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/svBhegc.jpg)
+
 
 
 ### Sample Business Process Model ###
 
-![http://i.imgur.com/XdEj4r8.jpg](http://i.imgur.com/XdEj4r8.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/XdEj4r8.jpg)
