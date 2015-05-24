@@ -10,12 +10,13 @@ Screenshot of the altered model with subprocess is shown below-
 
 ## Process model ##
 
-![http://i.imgur.com/iQFAQew.jpg](http://i.imgur.com/iQFAQew.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/iQFAQew.jpg)
 
 
 ## Subprocess ##
 
-![http://i.imgur.com/Bo6Cd98.jpg](http://i.imgur.com/Bo6Cd98.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/Bo6Cd98.jpg)
+
 
 As seen in the above screenshots, service to get inventory items, browse inventory items activity, and request selected item activity are all encapsulated in a single activity.
 
