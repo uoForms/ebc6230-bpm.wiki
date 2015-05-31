@@ -5,6 +5,7 @@
 The following screenshot describes the sample business process model constructed for Borrow process of Rare Books Collection
 ## High-Level Business Flow ##
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/Qho8d0f.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/FinalProject.jpg)
 
 
 
