@@ -11,7 +11,6 @@
 <li><a href="projectSchedules">Project Schedules</a></li>
 <li><a href="EBC6230_Users_names">EBC6230 Groups</a></li>
 <li><a href="uOttawa_VPN_SetUp">uOttawa VPN Setup</a></li>
-<li><a href="BlankScreen">Process Designer Shows Blank Process Center Page</a></li>
 <li><a href="IBM_BPM_855">IBM BPM v8.5.5 Process Designer Installation</a></li>
 <li><p>IBM BPM Concepts</p></li>
 
@@ -66,5 +65,6 @@
 <li><p>Suggested Reference Materials</p>
 
 <ul><li><a href="Resources">Resources</a></li></ul></li>
+<li><a href="BlankScreen">Process Designer Shows Blank Process Center Page</a></li>
 </ul></div></body>
 </html>
