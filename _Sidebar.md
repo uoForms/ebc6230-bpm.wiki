@@ -64,7 +64,7 @@
 <li><a href="goalModel1">Goal Model</a></li></ul></li></ul></li>
 <li><p>Suggested Reference Materials</p>
 
-<ul><li><a href="Resources">Resources</a></li></ul></li>
-<li><a href="BlankScreen">Process Designer Shows Blank Process Center Page</a></li>
+<ul><li><a href="Resources">Resources</a></li></ul>
+<ul><li><a href="BlankScreen">Process Designer Shows Blank Process Center Page</a></li></ul></li>
 </ul></div></body>
 </html>
