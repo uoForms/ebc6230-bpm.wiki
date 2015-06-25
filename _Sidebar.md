@@ -27,7 +27,8 @@
 <li><a href="WebServiceOrchestration">Web Service Orchestration</a></li>
 <li><a href="DecisionGateway">Decision Gateway</a></li>
 <li><a href="DebuggingProcess">Debugging a Process</a></li>
-<li><a href="SubProcess_LinkedProcess">Sub-Processes and Linked Processes</a></li></ul></li>
+<li><a href="SubProcess_LinkedProcess">Sub-Processes and Linked Processes</a></li>
+<li><a href="Monitoring-Events,-Tracking-Groups-and-Timing-Intervals">Monitoring Events, Tracking Groups and Timing Intervals</a></li></ul></li>
 <li><p>Tutorials</p>
 
 <ul><li><a href="Creating_Process_App">Tutorial: Creating Process Application in BPM Process Designer</a></li>
