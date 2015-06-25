@@ -8,7 +8,7 @@ There are two types of monitoring events: built-in auto-tracking events and user
 
 Below is an example of intermediate tracking nodes.  In this case, the time required to complete the approval of a request is being tracked.  The information will subsequently be used to generate custom reports.
 
-
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/IntermediateTrackingNode.bmp)
 
 # Tracking Groups: #
 
