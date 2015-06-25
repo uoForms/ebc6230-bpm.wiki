@@ -1,21 +1,29 @@
-Monitoring Events:
+#This page explains how to use monitoring events, tracking groups and timing intervals in IBM BPM
+
+# Monitoring Events:
+
 Monitoring events can be added to Business Process Diagrams (BPD) for tracking purposes or to capture information used in the generation of reports.  These events do not interfere with the execution of the processes defined in the process model.
+
 There are two types of monitoring events: built-in auto-tracking events and user-defined custom tracking events.  The assignments will focus on user-defined events which are emitted when process flows pass through intermediate tracking nodes.  These nodes are inserted onto BPDs at design time.
 
 Below is an example of intermediate tracking nodes.  In this case, the time required to complete the approval of a request is being tracked.  The information will subsequently be used to generate custom reports.
 
-Tracking Groups:
+
+
+# Tracking Groups: #
 
 Tracking groups are used to store tracking events for a timing interval.  Tracking groups allow greater control over tracked data and tracking events which is useful in the generation of custom reports.
 
 Below is an example of a tracking group.
 
-Timing Intervals:
+
+# Timing Intervals: #
 
 Timing intervals are used to analyze the amount of time that elapses between certain steps in a business process.  Tracking events are added to the BPD and then timing intervals are created to capture the duration between the defined start and end points. 
 
 
 
-Using tracking groups and timing intervals
+## Useful video demonstrating the concepts of tracking groups and timing intervals ##
+
 https://www.youtube.com/watch?v=geonKph0jhI
 
