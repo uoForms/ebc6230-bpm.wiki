@@ -14,12 +14,18 @@ Below is an example of intermediate tracking nodes.  In this case, the time requ
 
 Tracking groups are used to store tracking events for a timing interval.  Tracking groups allow greater control over tracked data and tracking events which is useful in the generation of custom reports.
 
-Below is an example of a tracking group.
+Below is an example of a tracking group:
+
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/TrackingGroup.jpg)
 
 
 # Timing Intervals: #
 
 Timing intervals are used to analyze the amount of time that elapses between certain steps in a business process.  Tracking events are added to the BPD and then timing intervals are created to capture the duration between the defined start and end points. 
+
+Below is an example of a timing interval:
+
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/TimingInterval.jpg)
 
 
 
