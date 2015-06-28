@@ -5,7 +5,7 @@ Once a business process has been created, there is often an interest in determin
 Reports and dashboards require information to be captured during the execution of a business process so that it can later be used for reporting purposes.  There are two methods through which information can be captured:   
 1) **Auto-tracking**: When auto-tracking is enabled, key performance data is automatically captured, through predefined tracking points, at the entry and exit of each activity and gateway. In order to enable auto-tracking, open the business process diagram (BPD) in designer and enable auto-tracking as shown below:
 
-
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/AutoTracking.jpg)
 
 2)**Custom Tracking**: To track information that is not included in metrics captured through auto-tracking, such as across BPDs and across process applications, tracking groups need to be defined. The first step is to create a tracking group in the BPD:
 
@@ -21,11 +21,8 @@ Below is an example of a timing interval:
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/TimingInterval.jpg)
 
-
-
-
-![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/TrackingGroup.jpg)
-
+   
+    
 
 
 ## Useful video demonstrating the concepts of tracking groups and timing intervals ##
