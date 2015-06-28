@@ -28,7 +28,7 @@
 <li><a href="DecisionGateway">Decision Gateway</a></li>
 <li><a href="DebuggingProcess">Debugging a Process</a></li>
 <li><a href="SubProcess_LinkedProcess">Sub-Processes and Linked Processes</a></li>
-<li><a href="MonitoringEvents_TrackingGroups_and_TimingIntervals">Monitoring Events, Tracking Groups and Timing Intervals</a></li></ul></li>
+<li><a href="MonitoringBusinessProcesses">Monitoring Business Processes</a></li></ul></li>
 <li><p>Tutorials</p>
 
 <ul><li><a href="Creating_Process_App">Tutorial: Creating Process Application in BPM Process Designer</a></li>
