@@ -4,34 +4,50 @@ This tutorial will go through the steps required to configure a custom monitorin
 
 ## Tutorial ##
 
-Step 1: The first steps are to create a simple BPD that contains a coach for inputting data and a coach for viewing the submitted data.  The high level BPD is shown below:
+**Step 1**: The first steps are to create a simple BPD that contains a coach for inputting data and a coach for viewing the submitted data.  The high level BPD is shown below:
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/SimpleProcess.jpg)
 
 The coach for collecting data inputs is shown below:
 
-![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/EntryForm.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/sMYcUIA.jpg)
 
 The coach for viewing the inputted data is shown below:
 
-![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ViewForm.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/svBhegc.jpg)
 
 
-Step 2: The next step is to enable auto-tracking so that the information being captured when the BPD is executed is stored to the database.  The screenshot below depicts how to enable auto-tracking:
+**Step 2**: The next step is to enable auto-tracking so that the information being captured when the BPD is executed is stored to the database.  The screenshot below depicts how to enable auto-tracking:
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/AutoTracking.jpg)
 
 
+**Step 3**: The next step is to create intermediate tracking events that will capture custom performance data.  Two tracking evente will be inserted into the BPD in order to capture the time required to complete the process.  The steps required to create an intermediate tracking node is shown below:
 
-Intermediate Timer Event specify a time interval in a process after or before which an activity needs to start.
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/TrackingEvent.jpg)
 
-After the specified time is elapsed, the process flows along the sequence line.
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/CreateTrackingEvent.jpg)
+
+**Step 4**: Once the tracking event is created, it needs to be associated with a tracking group.  As shown below, a new tracking group can be created from the Implementation section of the tracking event.  Select new beside the tracking group and name it TG_Student(x) - please use your assigned student number for this course.  Once you click Finish, the tracking group will be created and will have been associated with the tracking event.
+
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/NewTrackingGroup.jpg)
+
+**Step 5**: Repeat the steps in order to create the second tracking event that will mark the end of the process.  This time, instead of creating a new tracking group, select the tracking group that was just created in order to associate it with the tracking event.  The BPD should now look like:
+
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/FinalBPD.jpg)
+
+**Step 6**: The next step is to create a timing interval that will capture the duration of time that elapses between the two tracking events (i.e. BP_Start and BP_End) when the process is executed.  
 
 
-A time interval can be provided in the following two ways:
 
-  * By selecting the number of days, hours, and minutes that should elapse before the Timer is executed.
-  * By specifying a Custom date using JavaScript. This approach must return a JavaScript date object specifying when the Timer is to be executed.
+
+
+
+
+
+
+
+
 
 ## Tutorial to create and use timer event ##
 Let us assume a scenario, where in the student fills in a form and submits it to the department for review.
