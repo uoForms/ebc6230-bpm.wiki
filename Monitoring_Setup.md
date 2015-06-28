@@ -48,6 +48,10 @@ Repeat this step for the End Points but this time, select BP_End.  The time inte
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/TI_End.jpg)
 
+**Step 7**: The final step is the upload the tracking definitions that were just created to the database.  This is accomplished by selecting File/Upload Tracking Definitions as illustrated below:
+
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/UpdateTrackingDefs.jpg)
+
 
 
 
