@@ -1,6 +1,8 @@
-#This page explains how to use monitoring events, tracking groups and timing intervals in IBM BPM
+# Monitoring Business Processes
 
-# Monitoring Events
+Once a business process has been created, there is often an interest in determining how the modeled process is performing and how improvements can be achieved.  An effective method of gaining insight into business process performance is through visualisation methods.  This can be achieved through the creation of reports and dashboards.
+
+In order for   
 
 Monitoring events can be added to Business Process Diagrams (BPD) for tracking purposes or to capture information used in the generation of reports.  These events do not interfere with the execution of the processes defined in the process model.
 
