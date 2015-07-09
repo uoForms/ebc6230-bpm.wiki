@@ -1,4 +1,4 @@
-## Report Generation  ##
+## Generating Dashboard Reports  ##
 
 Steps:
 
