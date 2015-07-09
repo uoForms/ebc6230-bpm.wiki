@@ -24,17 +24,18 @@ Below are the steps required to create a sample dashboard report:
              ]
           }
        ]
-  };   
-     
+  };
+
 var chartData = [];
-for (var i=0; i<tw.local.SQLResult.listLength; i++) {
+for (var i=0; i &lt; tw.local.SQLResult.listLength; i++) {
         chartData[i] = {                    
                     "name": "" + tw.local.SQLResult[i].Month,
                     "value": tw.local.SQLResult[i].Count
                };
-        }        
+        }
 
-tw.local.ChartData.plots[0].series[0].data=chartData;</code></pre>
+tw.local.ChartData.plots[0].series[0].data=chartData;
+</code></pre>
 
 
 <li><li>5) On the Human Service, insert a coach and name it Dashboard Report.  At this point, the Human Service diagram should look like:</li></li>
