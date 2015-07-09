@@ -1,1 +1,33 @@
 ## Report Generation  ##
+
+
+
+Steps:
+
+1) Create a complex business object and name it ReportingData.  Add two parameters called Count (Integer) and Month (String).
+2) Create a new Heritage Human Service
+3) Create a nested service with the following parameters which calls the nested service getTutorialReportingData.  This call has an output parameter which is a list of ReportingData.
+4) Create a new script and add the following code:
+
+tw.local.ChartData={
+    plots: [
+        {
+            series:[
+                {
+                    label: "Request submission results",
+                    data: []
+                 }
+             ]
+          }
+       ]
+  };   
+     
+var chartData = [];
+for (var i=0; i<tw.local.SQLResult.listLength; i++) {
+        chartData[i] = {                    
+                    "name": "" + tw.local.SQLResult[i].Month,
+                    "value": tw.local.SQLResult[i].Count
+               };
+        }        
+
+tw.local.ChartData.plots[0].series[0].data=chartData; 
