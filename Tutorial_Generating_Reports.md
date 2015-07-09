@@ -1,7 +1,5 @@
 ## Report Generation  ##
 
-
-
 Steps:
 
 1) Create a complex business object and name it ReportingData.  Add two parameters called Count (Integer) and Month (String).
@@ -31,3 +29,7 @@ for (var i=0; i<tw.local.SQLResult.listLength; i++) {
         }        
 
 tw.local.ChartData.plots[0].series[0].data=chartData; 
+
+5) Under toolkits, add the Dashboard dependency.
+
+6) Create a coach.  
