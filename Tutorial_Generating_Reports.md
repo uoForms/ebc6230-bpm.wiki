@@ -38,10 +38,10 @@ tw.local.ChartData.plots[0].series[0].data=chartData;
 </code></pre>
 
 
-<li><li>5) On the Human Service, insert a coach and name it Dashboard Report.  At this point, the Human Service diagram should look like:</li></li>
-<li>![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ChartDiagramTutorial.jpg)</li>
+  5) On the Human Service, insert a coach and name it Dashboard Report.  At this point, the Human Service diagram should look like:
+  ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ChartDiagramTutorial.jpg)
 
-<li><li>6) Under toolkits, add the Dashboard dependency.</li></li>
+  6) Under toolkits, add the Dashboard dependency.
 
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ChartVariablesTutorial.jpg)
