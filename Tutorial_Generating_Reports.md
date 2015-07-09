@@ -1,4 +1,8 @@
-## Generating Dashboard Reports  ##
+## Dashboard Reports  ##
+
+Dashboard or progress reports are used to present, graphically, the current status and/or historical trends of chosen indicators that serve to give insight into an organisation's performance.  In order to create dashboard reports in IBM Process Designer, measurement points must first be defined on the process model as described in 
+
+ 
 
 Steps:
 
