@@ -2,6 +2,10 @@
 
 Dashboards or progress reports are used to represent, graphically, the current status and/or historical trends of chosen indicators that serve to give insight into an organisation's performance.  In order to create dashboard reports in IBM Process Designer, measurement points must first be defined on the process model as described in the following tutorial:  <a href="Monitoring_Setup">Monitoring</a>.  Information captured through the measurement points can then be gathered and reported on through the use of Dashboards.
 
+
+----------
+
+
 Below are the steps required to create a sample dashboard report:
 
   1) Complete the tutorial:  <a href="Monitoring_Setup">Monitoring</a>.
@@ -38,10 +42,13 @@ tw.local.ChartData.plots[0].series[0].data=chartData;
 </code></pre>
 
 
-  5) On the Human Service, insert a coach and name it Dashboard Report.  At this point, the Human Service diagram should look like:
+  5) On the Human Service, insert a coach and name it Dashboard Report.  At this point, the Human Service diagram should look like:<p>
   ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ChartDiagramTutorial.jpg)
+</p>
 
-  6) Under toolkits, add the Dashboard dependency.
+<p>6) Under toolkits, add the Dashboard dependency.</p>
+
+  7) 
 
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ChartVariablesTutorial.jpg)
