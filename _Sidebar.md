@@ -45,7 +45,7 @@
 <li><a href="TutorialSubprocesses">Tutorial: Sub-Process</a></li>
 <li><a href="TutorialLinkedProcess">Tutorial: Linked Process</a></li>
 <li><a href="TimerEvent">Tutorial: Timer Event</a></li>
-<li><a href="Monitoring_Setup">Tutorial: Monitoring</a></li></ul></li>
+<li><a href="Monitoring_Setup">Tutorial: Monitoring</a></li>
 <li><a href="Tutorial:-Generating_Reports">Tutorial: Generating Reports</a></li></ul></li>
 <li><p>Assignments</p>
 
