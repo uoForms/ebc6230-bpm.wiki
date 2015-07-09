@@ -12,11 +12,15 @@ Below are the steps required to create a sample dashboard report:
 
   2) On the same process diagram as step 1, create a complex business object and name it ReportingData.  Add two parameters called Count (Integer) and Month (String).
 
-  3) Create a new Heritage Human Service.
+  3)  Under toolkits, add the Dashboard dependency.
 
-  4) On the Human Service, insert a nested service and name it getTutorialReportingData.  It calls the nested service getTutorialReportingData.  This call has an output parameter which is a list of ReportingData.
+  4) Create a new Heritage Human Service and create the following variables:
 
-  5) On the Human Service, insert a new script and name it 'Build Chart Data'.  Add the following code:
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ChartVariablesTutorial.jpg)
+
+  5) On the Human Service, insert a nested service and name it getTutorialReportingData.  It calls the nested service getTutorialReportingData.  This call has an output parameter which is a list of ReportingData.
+
+  6) On the Human Service, insert a new script and name it 'Build Chart Data'.  Add the following code:
 <pre><code>tw.local.ChartData={ 
    plots: [
          {
@@ -42,16 +46,16 @@ tw.local.ChartData.plots[0].series[0].data=chartData;
 </code></pre>
 
 
-  5) On the Human Service, insert a coach and name it Dashboard Report.  At this point, the Human Service diagram should look like:<p>
+  7) On the Human Service, insert a coach and name it Dashboard Report.  At this point, the Human Service diagram should look like:<p>
   ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ChartDiagramTutorial.jpg)
 </p>
 
-<p>6) Under toolkits, add the Dashboard dependency.</p>
+  8)
 
-  7) 
+  9) 
 
 
-![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ChartVariablesTutorial.jpg)
+
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ChartConfig.jpg)
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ExposingChartToPortal.jpg)
