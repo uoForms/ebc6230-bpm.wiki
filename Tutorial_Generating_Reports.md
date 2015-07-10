@@ -50,17 +50,37 @@ tw.local.ChartData.plots[0].series[0].data=chartData;
   ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ChartDiagramTutorial.jpg)
 </p>
 
-  8)
+  8) On the filter menu, within the Coach, enable the Dashboard view.
 
-  9) 
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/CoachFilter.jpg)
 
-
+  9) Insert a Chart onto the coach.  Ensure the following configurations are set:
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ChartConfig.jpg)
 
+
+  10) On the overview tab of the Human Heritage Service, expose the Dashboard in the portal as illustrated below:
+
+
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ExposingChartToPortal.jpg)
+
+11)  Select the Process App Setttings dropdown and configure the environment variables as shown below:
+
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ChartProcessAppSettings.jpg)
-![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ChartPortalDisplay.jpg)
+
+You are now ready to run the Human service within process designer.  
 
 
+
+
+## Viewing the Dashboard in the Portal
+
+Another option is to view the Dashboard in the Portal.  Login to the Portal and select the "+" sign on the top menu bar then select your Dashboard.
+
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ChartPortalDisplay2.jpg)
+
+
+The Dashboard report should look something like:
+
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/FinalChart.jpg)
 
