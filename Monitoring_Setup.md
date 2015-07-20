@@ -23,9 +23,8 @@ This tutorial will go through the steps required to configure a custom monitorin
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/IntermediateEvent.jpg)
 
-![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/CreateTrackingEvent.jpg)
 
-**Step 4**: Once the tracking event is created, it needs to be associated with a tracking group.  As shown below, a new tracking group can be created from the Implementation section of the tracking event.  Select new beside the tracking group and name it TG_Student(x) - please use your assigned student number for this course.  Once you click Finish, the tracking group will be created and will have been associated with the tracking event.
+**Step 4**: Once the tracking event is created, it needs to be associated with a tracking group.  As shown below, a new tracking group can be created from the Implementation section of the intermediate tracking event.  Select new beside the tracking group and name it TrackRequests.  Once you click Finish, the tracking group will be created and will have been associated with the tracking event.
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/NewTrackingGroup.jpg)
 
