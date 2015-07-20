@@ -14,12 +14,12 @@ This tutorial will go through the steps required to configure a custom monitorin
 **Step 1**: Complete Assignment 3 SubProcess
 
 
-**Step 2**: The next step is to enable auto-tracking so that the information being captured when the BPD is executed is stored to the database.  The screenshot below depicts how to enable auto-tracking:
+**Step 2**: Enable auto-tracking so that the information being captured when the BPD is executed is stored to the database.  The screenshot below depicts how to enable auto-tracking:
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/AutoTracking.jpg)
 
 
-**Step 3**: The next step is to create intermediate tracking events that will capture custom performance data.  Three tracking events will be inserted into the BPD in order to capture performance information.  The steps required to create an intermediate tracking node is shown below:
+**Step 3**: Create intermediate tracking events that will capture custom performance data.  Three tracking events will be inserted into the BPD in order to capture performance information.  The steps required to create an intermediate tracking node is shown below:
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/IntermediateEvent.jpg)
 
@@ -30,7 +30,7 @@ This tutorial will go through the steps required to configure a custom monitorin
 
 **Step 5**: Repeat the steps in order to create the second and third tracking events.  This time, instead of creating a new tracking group, select the tracking group that was just created in order to associate it with the tracking event.  
 
-**Step 6**: The next step is to create a timing interval that will capture the duration of time that elapses between the two tracking events (ex. SubmitRequest and Approved) when the process is executed.  As shown below, create a new timing by selecting timing interval under the Performance option.  Name it TimingIntervalForSubmissions.
+**Step 6**: Create a timing interval that will capture the duration of time that elapses between the two tracking events (ex. SubmitRequest and Approved) when the process is executed.  As shown below, create a new timing by selecting timing interval under the Performance option.  Name it TimingIntervalForSubmissions.
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/CreateTimeInterval.jpg)
 
