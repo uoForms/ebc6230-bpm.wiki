@@ -30,7 +30,7 @@ This tutorial will go through the steps required to configure a custom monitorin
 
 **Step 5**: Repeat the steps in order to create the second and third tracking events.  This time, instead of creating a new tracking group, select the tracking group that was just created in order to associate it with the tracking event.  
 
-**Step 6**: The next step is to create a timing interval that will capture the duration of time that elapses between the two tracking events (i.e. SubmitRequest and Approved) when the process is executed.  As shown below, create a new timing by selecting timing interval under the Performance option.  Name it TimingIntervalForSubmissions.
+**Step 6**: The next step is to create a timing interval that will capture the duration of time that elapses between the two tracking events (ex. SubmitRequest and Approved) when the process is executed.  As shown below, create a new timing by selecting timing interval under the Performance option.  Name it TimingIntervalForSubmissions.
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/CreateTimeInterval.jpg)
 
