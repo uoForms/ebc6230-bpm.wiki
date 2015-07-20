@@ -28,21 +28,16 @@ This tutorial will go through the steps required to configure a custom monitorin
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/NewTrackingGroup.jpg)
 
-**Step 5**: Repeat the steps in order to create the second tracking event that will mark the end of the process.  This time, instead of creating a new tracking group, select the tracking group that was just created in order to associate it with the tracking event.  The BPD should now look like:
+**Step 5**: Repeat the steps in order to create the second and third tracking events.  This time, instead of creating a new tracking group, select the tracking group that was just created in order to associate it with the tracking event.  
 
-![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/FinalBPD.jpg)
-
-**Step 6**: The next step is to create a timing interval that will capture the duration of time that elapses between the two tracking events (i.e. BP_Start and BP_End) when the process is executed.  As shown below, create a new timing by selecting timing interval under the Performance option.  Name it TI_Student(x):
+**Step 6**: The next step is to create a timing interval that will capture the duration of time that elapses between the two tracking events (i.e. SubmitRequest and Approved) when the process is executed.  As shown below, create a new timing by selecting timing interval under the Performance option.  Name it TimingIntervalForSubmissions.
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/CreateTimeInterval.jpg)
 
-Once created, under Start Points, select add and select BP_Start as the start of your timing interval.  This step is shown below:
+Once created, configure the Timing Interval as shown below:
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/TI_Start.jpg)
 
-Repeat this step for the End Points but this time, select BP_End.  The time interval should now look like:
-
-![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/TI_End.jpg)
 
 **Step 7**: The final step is the upload the tracking definitions that were just created to the database.  This is accomplished by selecting File/Upload Tracking Definitions as illustrated below:
 
