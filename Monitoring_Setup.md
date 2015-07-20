@@ -7,17 +7,11 @@ This tutorial will go through the steps required to configure a custom monitorin
 
 ## Tutorial ##
 
-**Step 1**: The first steps are to create a simple BPD that contains a coach for inputting data and a coach for viewing the submitted data.  The high level BPD is shown below:
+## Process Model
 
-![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/SimpleProcess.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/MonitoringProcessModel.jpg)
 
-The coach for collecting data inputs is shown below:
-
-![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/sMYcUIA.jpg)
-
-The coach for viewing the inputted data is shown below:
-
-![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/svBhegc.jpg)
+**Step 1**: Complete Assignment 3 SubProcess
 
 
 **Step 2**: The next step is to enable auto-tracking so that the information being captured when the BPD is executed is stored to the database.  The screenshot below depicts how to enable auto-tracking:
@@ -25,9 +19,9 @@ The coach for viewing the inputted data is shown below:
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/AutoTracking.jpg)
 
 
-**Step 3**: The next step is to create intermediate tracking events that will capture custom performance data.  Two tracking evente will be inserted into the BPD in order to capture the time required to complete the process.  The steps required to create an intermediate tracking node is shown below:
+**Step 3**: The next step is to create intermediate tracking events that will capture custom performance data.  Three tracking events will be inserted into the BPD in order to capture performance information.  The steps required to create an intermediate tracking node is shown below:
 
-![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/TrackingEvent.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/IntermediateEvent.jpg)
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/CreateTrackingEvent.jpg)
 
