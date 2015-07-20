@@ -1,5 +1,8 @@
 # Introduction #
 
+Business process monitoring is real-time tracking of an activity or set of activities linked together that serve to accomplish specific organisational goals.  Monitoring is an important tool that allows organisations to measure and analyse process performance.  In doing so, process problems can be identified and steps can be taken towards improving the speed, quality and efficiency of an enterprise's business processes.
+  
+
 This tutorial will go through the steps required to configure a custom monitoring solution that will track the time required to fill out a form and view the submitted information.
 
 ## Tutorial ##
