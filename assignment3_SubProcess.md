@@ -18,6 +18,8 @@ The workflow of the business process:
   * Next, he changes the quantity field value of the selected item only (in a separate browser) with information about the user: clerk name and email address.
   * The store clerk finally submits the request to the manager for approval.
 
+The concept of monitoring will be introduced to capture the average duration of order approval versus order rejection.  Results will be displayed on the portal through dashboard reporting.
+
 
 ### Note: ###
 All the above summarized steps should be encapsulated in a single activity.
@@ -35,7 +37,7 @@ Use subprocess concepts to encapsulate-
   * Once the manager receives the request, he can either approve the order of the selected items or reject it.
   * If the order is approved, the details of the ordered materials are updated in the database. When the order is placed, the manager should be able to view the placed orders. So, the process should contain an activity to display the orders from the database.
   * If the order is not approved by the manager, the process should successfully terminate.
-  * The concept of monitoring will be introduced to capture the average duration of order approval versus order rejection.  Results will be displayed on the portal through dashboard reporting.
+ 
 
 
 ### Process Walkthrough ###
