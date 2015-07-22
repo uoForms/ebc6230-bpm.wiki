@@ -2,7 +2,7 @@
 
 # Assignment(3) Part(1) Subprocess #
 
-This part of assignment3 is an extension of assignment2.
+This part of assignment3 is an extension of assignment2 and will introduce the concepts of monitoring and dashboard reporting.
 
 ## Question ##
 
@@ -35,6 +35,7 @@ Use subprocess concepts to encapsulate-
   * Once the manager receives the request, he can either approve the order of the selected items or reject it.
   * If the order is approved, the details of the ordered materials are updated in the database. When the order is placed, the manager should be able to view the placed orders. So, the process should contain an activity to display the orders from the database.
   * If the order is not approved by the manager, the process should successfully terminate.
+  * The concept of monitoring will be introduced to capture the average duration of order approval versus order rejection.  Results will be displayed on the portal through dashboard reporting.
 
 
 ### Process Walkthrough ###
