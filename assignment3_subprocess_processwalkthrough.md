@@ -21,3 +21,11 @@ Screenshot of the altered model with subprocess is shown below-
 As seen in the above screenshots, service to get inventory items, browse inventory items activity, and request selected item activity are all encapsulated in a single activity.
 
 This activity containing three other activities is used in the business process model.
+
+
+##  Monitoring ##
+
+The goal of monitoring this business process will be to determine the duration of the approval process and the rejection process.  The results will be graphically represented through the use of dashboard reports.  Use the <a href="Monitoring_Setup">Monitoring</a> and <a href="Tutorial_Generating_Reports">Dashboard Reports</a> tutorials to configure your business process to support the following monitoring and reporting requirements:
+
+**Process Model**
+
