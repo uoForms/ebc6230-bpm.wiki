@@ -6,7 +6,7 @@ Dashboards or progress reports are used to represent, graphically, the current s
 ----------
 
 
-Below are the steps required to create a sample dashboard report:
+Below are the steps required to create a sample dashboard report that will return the total number of orders submitted per month:
 
   1) Complete the tutorial:  <a href="Monitoring_Setup">Monitoring</a>.
 
@@ -18,9 +18,12 @@ Below are the steps required to create a sample dashboard report:
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ChartVariablesTutorial.jpg)
 
-  5) On the Human Service, insert a nested service and name it getTutorialReportingData.  It calls the nested service getTutorialReportingData.  This call has an output parameter which is a list of ReportingData.
-
-  6) On the Human Service, insert a new script and name it 'Build Chart Data'.  Add the following code:
+  5) Create an integration service which returns the total number of orders submitted per month using:
+        WSDL URI: https://bpm2.site.uottawa.ca:9443/teamworks/webservices/AWS/Assignments.tws?WSDL
+        Operation: getTutorialReportingData()
+        Output parameter: List of ReportingData
+        
+   6) On the Human Service, insert a new script and name it 'Build Chart Data'.  Add the following code:
 <pre><code>tw.local.ChartData={ 
    plots: [
          {
