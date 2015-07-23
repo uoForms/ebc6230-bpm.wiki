@@ -57,13 +57,13 @@ var chartData = [];
                     "value": tw.local.SQLResultSet[0].approved
                };
                
-                chartData[1] = {                    
+  chartData[1] = {                    
                   "name": "" + "Rejected",
-                    "value": tw.local.SQLResultSet[0].rejected
+                  "value": tw.local.SQLResultSet[0].rejected
                };   
       
       
-      tw.local.ChartData.plots[0].series[0].data=chartData; 
+tw.local.ChartData.plots[0].series[0].data=chartData; 
 </code></pre>
 
 
