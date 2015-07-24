@@ -75,6 +75,6 @@ tw.local.ChartData.plots[0].series[0].data=chartData;
 
 -----------------------------
 
-The Dashboard report should look something like:
+The dashboard report is illustrated below:
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/SubmissionDurations.jpg)
