@@ -73,6 +73,7 @@ var chartData = [];
 tw.local.ChartData.plots[0].series[0].data=chartData; 
 </code></pre>
 
+-----------------------------
 
 The Dashboard report should look something like:
 
