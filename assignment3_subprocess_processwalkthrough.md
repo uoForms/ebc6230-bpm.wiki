@@ -34,7 +34,14 @@ The goal of monitoring this business process will be to determine the duration o
 
  1) Create a complex business object and name it AverageDurations.  Add two parameters called approved (decimal) and rejected (decimal).
 
- 2) In order to retrieve the average durations for accepted and rejected orders, the method getAverageDurations needs to be called from the webservice: https://bpm2.site.uottawa.ca:9443/teamworks/webservices/AWS/Assignments.tws?WSDL
+ 2) Retrieve the average durations for accepted and rejected orders using: 
+
+        WSDL URI: https://bpm2.site.uottawa.ca:9443/teamworks/webservices/AWS/Assignments.tws?WSDL
+
+        Operation: getAverageDurations()
+
+        Output parameter: List of AverageDurations 
+
 
  3) On the Human Service, the script 'Build Chart Data' needs to have the following code inserted:
 <pre><code>tw.local.ChartData={
@@ -67,3 +74,6 @@ tw.local.ChartData.plots[0].series[0].data=chartData;
 </code></pre>
 
 
+The Dashboard report should look something like:
+
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/SubmissionDurations.jpg)
