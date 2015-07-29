@@ -31,5 +31,8 @@ Below is an example of a timing interval:
 https://www.youtube.com/watch?v=geonKph0jhI
 
 ## Tutorial ##
-[Tutorial: Decision Gateway](Tutorial_DecisionGateway)
+[Tutorial: Monitoring](Monitoring_Setup)
+
+<li><a href="Monitoring_Setup">Tutorial: Monitoring</a></li>
+<li><a href="Tutorial_Generating_Reports">Tutorial: Dashboard Reports</a></li>
 
