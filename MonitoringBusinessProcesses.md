@@ -30,3 +30,6 @@ Below is an example of a timing interval:
 
 https://www.youtube.com/watch?v=geonKph0jhI
 
+## Tutorial ##
+[Tutorial: Decision Gateway](Tutorial_DecisionGateway)
+
