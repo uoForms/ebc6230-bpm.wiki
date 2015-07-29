@@ -3,6 +3,7 @@
 Once a business process has been created, there is often an interest in determining how the modeled process is performing and how improvements can be achieved.  An effective method of gaining insight into business process performance is through visualisation methods.  This can be achieved through the creation of reports and dashboards.     
 
 Reports and dashboards require information to be captured during the execution of a business process so that it can later be used for reporting purposes.  There are two methods through which information can be captured:   
+
 1) **Auto-tracking**: When auto-tracking is enabled, key performance data is automatically captured, through predefined tracking points, at the entry and exit of each activity and gateway. In order to enable auto-tracking, open the business process diagram (BPD) in designer and enable auto-tracking as shown below:
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/AutoTracking.jpg)
