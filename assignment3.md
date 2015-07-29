@@ -1,7 +1,7 @@
 ## Assignment 3 ##
-This assignment targets the subprocess and linked process concepts.
+This assignment targets subprocesses, linked processes, monitoring and dashboard reporting concepts.
 
-The assignment(3) is composed of 2 parts:
+The assignment(3) is composed of 3 parts:
 
 
 **Part(1)**
@@ -23,6 +23,15 @@ This involves use of linked process.
 ### Related tutorials ###
 
 [Linked Processes](TutorialLinkedProcess)
+
+
+**Part(3)**
+
+This involves use of monitoring and dashboard reporting.
+
+[Assignment3 Part(3) Monitoring and Dashboard Reporting](assignment3_LinkedProcess)
+
+### Related tutorials ###
 
 [Monitoring](Monitoring_Setup)
 
