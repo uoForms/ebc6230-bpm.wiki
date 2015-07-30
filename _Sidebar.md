@@ -57,7 +57,10 @@
 <ul><li><a href="assignment3_SubProcess">Assignment 3 SubProcess</a></li>
 <li><a href="assignment3_subprocess_processwalkthrough">Assignment3 SubProcess Process Walkthrough</a></li>
 <li><a href="assignment3_LinkedProcess">Assignment 3 Linked-Process</a></li>
-<li><a href="assignment3_linkedProcess_processwalkthrough">Assignment3 Linked-Process Walkthrough</a></li></ul></li></ul></li>
+<li><a href="assignment3_linkedProcess_processwalkthrough">Assignment3 Linked-Process Walkthrough</a></li>
+<li><a href="Assignment3_Monitoring_Reporting">Assignment3 Monitoring and Dashboard reporting</a></li>
+<li><a href="Assignment3_Monitoring_ReportingWalkthrough">Assignment3 Monitoring and Dashboard reporting Walkthrough</a></li></ul></li></ul></li>
+
 <li><p>Project</p>
 
 <ul><li><a href="Project_RareBooksCollection">Project: Rare Books Collection</a> <br>
