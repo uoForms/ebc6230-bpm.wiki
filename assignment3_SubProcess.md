@@ -2,7 +2,7 @@
 
 # Assignment(3) Part(1) Subprocess #
 
-This part of assignment3 is an extension of assignment2 and will introduce the concepts of monitoring and dashboard reporting.
+This part of assignment3 is an extension of assignment2.
 
 ## Question ##
 
@@ -17,8 +17,6 @@ The workflow of the business process:
   * Then, he selects only 1 item from the list.
   * Next, he changes the quantity field value of the selected item only (in a separate browser) with information about the user: clerk name and email address.
   * The store clerk finally submits the request to the manager for approval.
-
-The concept of monitoring will be introduced to capture the average duration of order approval versus order rejection.  Results will be displayed on the portal through dashboard reporting.
 
 
 ### Note: ###
@@ -47,6 +45,4 @@ Use subprocess concepts to encapsulate-
 ### Related Tutorials ###
 [Sub-Processes ](TutorialSubprocesses)
 
-  <a href="Monitoring_Setup">Monitoring</a>
-
-  <a href="Tutorial_Generating_Reports">Dashboard Reports</a>
+ 
