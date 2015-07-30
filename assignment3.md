@@ -29,7 +29,7 @@ This involves use of linked process.
 
 This involves use of monitoring and dashboard reporting.
 
-[Assignment3 Part(3) Monitoring and Dashboard Reporting](assignment3_LinkedProcess)
+[Assignment3 Part(3) Monitoring and Dashboard Reporting](Assignment3_Monitoring_Reporting)
 
 ### Related tutorials ###
 
