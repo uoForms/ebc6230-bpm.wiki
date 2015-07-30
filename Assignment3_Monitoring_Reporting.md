@@ -2,7 +2,9 @@
 
 # Assignment(3) Part(3) Monitoring and Dashboard Reporting#
 
-The concept of monitoring will be introduced to capture the average duration of order approval versus order rejection using the process model developed in Part(1) of assignment(3).  Results will be displayed on the portal through dashboard reporting.
+In order to introduce the concepts of monitoring and dashboard reporting, the process model developed in Assignment(3) Part(1) will be used.  The Monitoring and Dashboard Reporting tutorials provide the configuration steps required to capture monitoring information and report on it.
+
+Part(3) will serve to capture monitoring information that will result in the generation of a dashboard report displaying the average time it takes an order submitted by the clerk to get approved or rejected by the manager.  
 
 
 ### Process Walkthrough ###
