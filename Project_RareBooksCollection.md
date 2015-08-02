@@ -159,22 +159,24 @@ As part of the project, there is a reporting requirement to produce a dashboard 
 ## Prerequisite ##
 
   1. Create a business object having 3 parameters.
-Business Object: ReturnedBookStatus
-Parameters:
+  Business Object: ReturnedBookStatus
+  Parameters:
 
 CountWithoutFine (Integer)
+
 CountWithFine (Integer)
+
 CountLost (Integer)
 
 
 ## Provided: ##
-Use the provided Webservice to design process modules.
-The webservice has several needed operations that can be used to construct a business model for Rare Books Collection.
+Use the provided Webservice to retrieve the data required to produce the dashboard report.
+
 
 ### WSDL: ###
 https://bpm2.site.uottawa.ca:9443/teamworks/webservices/RBC/EBC6230Project_RareBookCollection.tws?WSDL
 
-Use the following Webservice operations to construct the business process:
+Use the following Webservice operation to construct the dashboard report:
   * ### getRareBookReturnTotals###
 This WS operation returns the total number of rare books that have been returned without a fine, with a fine and those that have been reported lost. The o/p is of ReturnedBookStatus type list.
 
@@ -188,15 +190,10 @@ This WS operation returns the total number of rare books that have been returned
 
 
 
-
-
-
-
-
 ## Related Tutorials ##
 
-  * [Tutorial: Monitoring](SimpleCoach)
-  * [Tutorial: Dashboard Reporting](VariableBinding)
+  * [Tutorial: Monitoring](Monitoring_Setup)
+  * [Tutorial: Dashboard Reporting](Tutorial_Generating_Reports)
   
 
 
