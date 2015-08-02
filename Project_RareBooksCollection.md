@@ -159,14 +159,16 @@ As part of the project, there is a reporting requirement to produce a dashboard 
 ## Prerequisite ##
 
   1. Create a business object having 3 parameters.
+
   Business Object: ReturnedBookStatus
+
   Parameters:
 
-CountWithoutFine (Integer)
+    CountWithoutFine (Integer)
 
-CountWithFine (Integer)
+    CountWithFine (Integer)
 
-CountLost (Integer)
+    CountLost (Integer)
 
 
 ## Provided: ##
