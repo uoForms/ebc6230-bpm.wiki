@@ -68,7 +68,7 @@ tw.local.ChartData.plots[0].series[0].data=chartData;
   10) On the overview tab of the Human Heritage Service, expose the Dashboard in the portal as illustrated below:
 
 
-![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ExposingChartToPortal.jpg)
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/OverviewTabHeritageInterface.jpg)
 
 11)  Select the Process App Setttings dropdown and configure the environment variables as shown below:
 
