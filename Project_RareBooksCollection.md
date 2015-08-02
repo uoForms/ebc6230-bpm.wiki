@@ -149,3 +149,8 @@ Above operations are the must-use operations, which means you should use all the
   * [Tutorial: Linked Process](TutorialLinkedProcess)
   * [Tutorial: Making Process Variables' value visible in the Process Portal](ProcessVariablesVisibleInPortal)
   * [Tutorial: Timer Event](TimerEvent)
+
+--------------------------------------------------------
+
+## Dashboard Reporting Requirements ##
+
