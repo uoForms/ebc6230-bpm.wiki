@@ -154,3 +154,49 @@ Above operations are the must-use operations, which means you should use all the
 
 ## Dashboard Reporting Requirements ##
 
+As part of the project, there is a reporting requirement to produce a dashboard showing the total number of rare books that have been returned without a fine, with a fine or reported lost.
+
+## Prerequisite ##
+
+  1. Create a business object having 3 parameters.
+Business Object: ReturnedBookStatus
+Parameters:
+
+CountWithoutFine (Integer)
+CountWithFine (Integer)
+CountLost (Integer)
+
+
+## Provided: ##
+Use the provided Webservice to design process modules.
+The webservice has several needed operations that can be used to construct a business model for Rare Books Collection.
+
+### WSDL: ###
+https://bpm2.site.uottawa.ca:9443/teamworks/webservices/RBC/EBC6230Project_RareBookCollection.tws?WSDL
+
+Use the following Webservice operations to construct the business process:
+  * ### getRareBookReturnTotals###
+This WS operation returns the total number of rare books that have been returned without a fine, with a fine and those that have been reported lost. The o/p is of ReturnedBookStatus type list.
+
+
+
+
+
+> ## User Story Walk Through with Screenshots ##
+[Process WalkThrough & User Story](RareBooksCollectionProcessWalkthrough)
+
+
+
+
+
+
+
+
+
+## Related Tutorials ##
+
+  * [Tutorial: Monitoring](SimpleCoach)
+  * [Tutorial: Dashboard Reporting](VariableBinding)
+  
+
+
