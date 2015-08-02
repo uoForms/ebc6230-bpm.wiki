@@ -54,6 +54,7 @@ https://bpm2.site.uottawa.ca:9443/teamworks/webservices/RBC/EBC6230Project_RareB
 
 
 Use the following Webservice operations to construct the business process:
+
   * ### getStudentDetails ###
 This WS operation accepts userName as input and returns all the details of the student matching the provided userName. So, the i/p is of String type, while the o/p will be of StudentDetails type list.
 
@@ -178,9 +179,14 @@ Use the provided Webservice to retrieve the data required to produce the dashboa
 ### WSDL: ###
 https://bpm2.site.uottawa.ca:9443/teamworks/webservices/RBC/EBC6230Project_RareBookCollection.tws?WSDL
 
-Use the following Webservice operation to construct the dashboard report:
-  * ### getRareBookReturnTotals###
-This WS operation returns the total number of rare books that have been returned without a fine, with a fine and those that have been reported lost. The o/p is of ReturnedBookStatus type list.
+Use the following Webservice operation to construct the dashboard report:  
+
+  * ### getRareBookReturnTotals ###
+
+  This WS operation returns the total number of rare books that have been returned without a fine, with a fine and those that have been reported lost. The o/p is of ReturnedBookStatus type list.
+
+
+
 
 
 
