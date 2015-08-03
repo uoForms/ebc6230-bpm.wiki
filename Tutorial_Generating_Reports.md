@@ -19,6 +19,10 @@ Below are the steps required to leverage the out of the box dashboard reports th
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/OutOfBoxReport1.jpg)
 
+  3) Clicking on the name of the business process will generate a process performance dashboard report.  This report is a summary of the process instances that have been executed.
+
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/OutOfBoxReport2.jpg)
+
 
 ----------
 ### Custom Reports ###
