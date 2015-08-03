@@ -9,7 +9,15 @@ Dashboards or progress reports are used to represent, graphically, the current s
 <a name="Box"> </a>
 ### Out of the Box Reports ###
 
- Below are the steps required to leverage the out of the box dashboard reports that are exposed through the Portal: 
+Below are the steps required to leverage the out of the box dashboard reports that are exposed through the Portal: 
+  
+  1) On the overview tab of the business process model you wish to expose, select which users will be able to view the dashboard report through the Portal.  This is accomplished by configuring the "Expose Performance Metrics" setting as seen below:
+
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/OverviewTabOutOfBoxReport.jpg)
+
+  2) Log into the Portal.  Ensure you use credentials that will have access to the out of the box reports - as defined in step 1.  Select Process Performance tab and you will see the business process you have exposed in step 1:
+
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/OutOfBoxReport1.jpg)
 
 
 ----------
