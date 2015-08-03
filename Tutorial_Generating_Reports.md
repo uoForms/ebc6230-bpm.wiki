@@ -101,7 +101,7 @@ You are now ready to run the Human service within process designer.
 
 
 
-## Viewing the Dashboard in the Portal
+## Viewing the Custom Dashboard in the Portal
 
 Another option is to view the Dashboard in the Portal.  Login to the Portal and select the "+" sign on the top menu bar then select your Dashboard.
 
