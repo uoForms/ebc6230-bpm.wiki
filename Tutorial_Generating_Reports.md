@@ -6,9 +6,10 @@ Dashboards or progress reports are used to represent, graphically, the current s
 
 
 ----------
+<a name="Box"> </a>
 ### Out of the Box Reports ###
 
-<a name="Box"> Below are the steps required to leverage the out of the box dashboard reports that are exposed through the Portal: </a>
+ Below are the steps required to leverage the out of the box dashboard reports that are exposed through the Portal: 
 
 
 ----------
