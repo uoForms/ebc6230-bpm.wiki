@@ -80,6 +80,6 @@ At this point, if the user owes fine on this returned book, he needs to pay the 
 
 The Dashboard report required for this project is shown below:
 
-
+--Change report title to Annual totals.... --
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/RareBookReport.jpg)
