@@ -1,9 +1,6 @@
 # Assignment3 Linked Process
 
-[Back to Assignment 3](assignment3)
-
-
-# Assignment(3) Part(2) Linked Process #
+# Assignment(3) Part(B) Linked Process #
 
 ## Question ##
 Part (2) of Assignment(3) involves the use of Linked Process in designing a business process.
