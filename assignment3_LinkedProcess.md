@@ -1,12 +1,9 @@
-# Assignment3 Linked Process
-
 # Assignment(3) Part(B) Linked Process #
 
-## Question ##
-Part (2) of Assignment(3) involves the use of Linked Process in designing a business process.
+Part (B) of Assignment(3) involves the use of Linked Process in designing a business process.
 
 
-Alter Assignment 3 (Part1) to have both the store clerk and the customer request for an unavailable item. The requests should be then verified by the manager. The manager can approve or reject the requested item.
+Alter Assignment 3 (Part A) to have both the store clerk and the customer request for an unavailable item. The requests should be then verified by the manager. The manager can approve or reject the requested item.
 
 The process should have four main participants:
 
@@ -61,7 +58,7 @@ _**User type: Manager**_
 
 Screenshots of business process flow can be seen here:
 
-[Assignment3 Linked-Process Walkthrough](assignment3_linkedProcess_processwalkthrough)
+[Assignment3 Part(B) Linked-Process Walkthrough](assignment3_linkedProcess_processwalkthrough)
 
 
 ### Related tutorials ###
