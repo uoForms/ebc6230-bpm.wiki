@@ -12,7 +12,8 @@ The process should involve 4 participating actors:
 Note: These determine the Swim lanes in the process.
 
 The requirements are as follows:
-  1. Process should strictly be for borrowing a book from the rare books collection at the library according to the following rules:
+
+1) Process should strictly be for borrowing a book from the rare books collection at the library according to the following rules:
 
 > a. A student can borrow a rare book for 2 minutes.  At any time student can borrow only one rare book and Once a rare book is borrowed, student cannot borrow a second rare book until the borrowed book is returned and all fine (if exists) is cleared.
 
@@ -28,9 +29,9 @@ The requirements are as follows:
 
 > g.  If all money owed has been paid, and the rare book has been returned or reported lost, then the student is allowed to borrow another rare book (i.e. start over at step 2).
 
-2. Process monitoring should produce a dashboard showing the total number of rare books that have been returned without a fine, with a fine or reported lost.
+2) Process monitoring should produce a dashboard showing the total number of rare books that have been returned without a fine, with a fine or reported lost.
 
-## 1. Process Prerequisites ##
+## A. Process Prerequisites ##
 
   1. Create a business object having 11 parameters.
 Business Object: LibraryItem
@@ -153,7 +154,7 @@ Above operations are the must-use operations, which means you should use all the
 
 --------------------------------------------------------
 
-## 2. Process Monitoring Prerequisites ##
+## B. Process Monitoring Prerequisites ##
 
   1. Create a business object having 3 parameters.
 
