@@ -1,6 +1,4 @@
-[Back to Assignment 3](assignment3)
-
-[Back to Assignment3\_Monitoring and Dashboard Reporting](Assignment3_Monitoring_Reporting)
+[Back to Assignment 3 Part (C) - Monitoring](Assignment3_Monitoring_Reporting)
 
 ##  Monitoring ##
 
