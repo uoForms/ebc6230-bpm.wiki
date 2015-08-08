@@ -6,7 +6,7 @@ This part of assignment3 is an extension of assignment2.
 
 ## Question ##
 
-The purpose of Part (1) is to use the concept of “Sub-process” to hide the granular details of the process.
+The purpose of Part (A) is to use the concept of “Sub-process” to hide the granular details of the process.
 The process has three main participants:
 store clerk, the manager and the system.
 
