@@ -1,8 +1,6 @@
 #This page describes the process solution flow with screenshots
 
-[Back to Assignment 3](assignment3)
-
-[Back to Assignment3\_SubProcess](assignment3_SubProcess)
+[Back to Assignment 3 Part (A)](assignment3)
 
 Note: Screenshots of the process will remain same as Assignment 2.
 
