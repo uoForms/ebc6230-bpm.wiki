@@ -1,5 +1,3 @@
-[Back to Assignment 3](assignment3)
-
 # Assignment(3) Part(A) Subprocess #
 
 This part of assignment3 is an extension of assignment2.
