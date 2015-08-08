@@ -54,7 +54,7 @@
 <li><a href="assignment2">Assignment 2</a> <br>
 <ul><li><a href="assignment2_processwalkthrough">Process Walkthrough</a></li></ul></li>
 <li><a href="assignment3">Assignment 3 Part (A) - SubProcess </a> <br>
-<ul><li><a href="assignment3_SubProcess">Process Walkthrough</a></li></ul></li>
+<ul><li><a href="assignment3_subprocess_processwalkthrough">Process Walkthrough</a></li></ul></li>
 <li><a href="assignment3_subprocess_processwalkthrough">Process Walkthrough</a></li>
 <li><a href="assignment3_LinkedProcess">Assignment 3 Part (B) - Linked-Process</a><br>
 <ul><li><a href="assignment3_linkedProcess_processwalkthrough">Process Walkthrough</a></li></ul></li>
