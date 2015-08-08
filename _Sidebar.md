@@ -54,12 +54,12 @@
 <li><a href="assignment2">Assignment 2</a> <br>
 <ul><li><a href="assignment2_processwalkthrough">Process Walkthrough</a></li></ul></li>
 <li><a href="assignment3">Assignment 3 Part (A) - SubProcess </a> <br>
-<ul><li><a href="assignment3_SubProcess">Assignment 3 Part (A) - SubProcess Process Walkthrough</a></li>
+<ul><li><a href="assignment3_SubProcess">Process Walkthrough</a></li></ul></li>
 <li><a href="assignment3_subprocess_processwalkthrough">Assignment3 SubProcess Process Walkthrough</a></li>
-<li><a href="assignment3_LinkedProcess">Assignment 3 Linked-Process</a></li>
-<li><a href="assignment3_linkedProcess_processwalkthrough">Assignment3 Linked-Process Walkthrough</a></li>
-<li><a href="Assignment3_Monitoring_Reporting">Assignment3 Monitoring and Dashboard reporting</a></li>
-<li><a href="Assignment3_Monitoring_ReportingWalkthrough">Assignment3 Monitoring and Dashboard reporting Walkthrough</a></li></ul></li></ul></li>
+<li><a href="assignment3_LinkedProcess">Assignment 3 Part (B) - Linked-Process</a><br>
+<ul><li><a href="assignment3_linkedProcess_processwalkthrough">Process Walkthrough</a></li></ul></li>
+<li><a href="Assignment3_Monitoring_Reporting">Assignment3 Part (C) - Monitoring</a> <br>
+<ul><li><a href="Assignment3_Monitoring_ReportingWalkthrough">Process Walkthrough</a></li></ul></li>
 
 <li><p>Project</p>
 
