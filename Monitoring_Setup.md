@@ -67,6 +67,8 @@ Complete this step by configuring the "End Points", as shown below:
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/UpdateTrackingDefs.jpg)
 
+This step is required to push all of the configurations done in this section to the Performance Data Warehouse tables.  These tables will store the performance data collected by the tracking events.
+
 
 
 
