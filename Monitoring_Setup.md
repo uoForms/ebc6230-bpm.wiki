@@ -54,7 +54,7 @@ This time, instead of creating a new tracking group, select the tracking group t
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/CreateTimeInterval.jpg)
 
-To configure the Timing Interval, under "Start Points", hit the new button and select "SubmitRequest":
+To configure the Timing Interval, under "Start Points", hit the neAdd button and select "SubmitRequest":
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ConfigureTimingInt.jpg)
 
