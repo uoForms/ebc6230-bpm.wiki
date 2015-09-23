@@ -29,15 +29,26 @@ b) Name the tracking event SubmitRequest:
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/IntermediateEvent1.jpg)
 
-c) In the bottom properties tab, select the Implementation section and set the Intermediate Event Detail to "Tracking".  
+c) In the bottom properties tab, select the Implementation section and set the Intermediate Event Details to "Tracking".  
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/IntermediateEvent1.jpg)
 
-**Step 4**: Once the tracking event is created, it needs to be associated with a tracking group.  As shown below, a new tracking group can be created from the Implementation section of the intermediate tracking event.  Select new beside the tracking group and name it TrackRequests.  Once you click Finish, the tracking group will be created and will have been associated with the tracking event.
+**Step 4**: Once the tracking event is created, it needs to be associated with a tracking group.  As shown below, a new tracking group can be created from the Implementation section of the intermediate tracking event.  Select new beside the tracking group and name it TrackRequests.  
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/NewTrackingGroup.jpg)
 
-**Step 5**: Repeat the steps in order to create the second and third tracking events.  This time, instead of creating a new tracking group, select the tracking group that was just created in order to associate it with the tracking event.  
+Once you click Finish, the tracking group will be created and will have been associated with the tracking event.
+
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/IntermediateEvent.jpg)
+
+**Step 5**: Repeat the steps in order to create the second and third tracking events called Rejected and Approved. The image below illustrates where these two new tracking events should be located:
+
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/Flags.jpg)
+
+This time, instead of creating a new tracking group, select the tracking group that was just created in order to associate it with the tracking event, as shown below:  
+
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/SelectTrackingGroup.jpg)
+
 
 **Step 6**: Create a timing interval that will capture the duration of time that elapses between the two tracking events (ex. SubmitRequest and Approved) when the process is executed.  As shown below, create a new timing by selecting timing interval under the Performance option.  Name it TimingIntervalForSubmissions.
 
