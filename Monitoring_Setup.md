@@ -14,7 +14,7 @@ This tutorial will go through the steps required to configure a custom monitorin
 **Step 1**: Complete Assignment 3 SubProcess
 
 
-**Step 2**: Enable auto-tracking so that the information being captured when the BPD is executed is stored to the database.  The screenshot below depicts how to enable auto-tracking:
+**Step 2**: Enable auto-tracking so that the information being captured when the BPD is executed is stored to the database.  The screenshot below depicts how to enable auto-tracking. Please ensure that the checkbox for "Enable Tracking" is checked:
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/AutoTracking.jpg)
 
