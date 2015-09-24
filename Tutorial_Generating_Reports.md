@@ -16,18 +16,15 @@ Below are the steps required to leverage the out of the box dashboard reports th
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/SelectProcess.jpg)
 
 
-On the overview tab,, select which users will be able to view the dashboard report through the Portal.  This is accomplished by configuring the "Expose Performance Metrics" setting as seen below:
+On the overview tab, select which users will be able to view the dashboard report through the Portal.  This is accomplished by configuring the "Expose Performance Metrics" setting as seen below:
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ExposingBP.jpg)
 
-
-![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/OverviewTabOutOfBoxReport.jpg)
 
   2) Log into the Portal as Manager (or the user you selected to have access to view the dashboard reports in step 1 under "Expose Performance Metrics"). Select Process Performance tab and you will see the business process you have exposed in step 1:
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/PerfDashboard.jpg)
 
-![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/OutOfBoxReport1.jpg)
 
   3) Clicking on the name of the business process will generate a process performance dashboard report.  This report is a summary of the process instances that have been executed.
 
