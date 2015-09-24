@@ -23,7 +23,9 @@ On the overview tab,, select which users will be able to view the dashboard repo
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/OverviewTabOutOfBoxReport.jpg)
 
-  2) Log into the Portal.  Ensure you use credentials that will have access to the out of the box reports - as defined in step 1.  Select Process Performance tab and you will see the business process you have exposed in step 1:
+  2) Log into the Portal as Manager (or the user you selected to have access to view the dashboard reports in step 1 under "Expose Performance Metrics"). Select Process Performance tab and you will see the business process you have exposed in step 1:
+
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/PerfDashboard.jpg)
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/OutOfBoxReport1.jpg)
 
