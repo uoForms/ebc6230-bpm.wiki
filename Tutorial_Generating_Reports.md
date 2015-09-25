@@ -39,9 +39,11 @@ Custom reports allow the user to capture information that is tailored to the met
 
   1) Complete the tutorial:  <a href="Monitoring_Setup">Monitoring</a>.
 
-  2) On the same process diagram as step 1, create a complex business object and name it ReportingData.  Add two parameters called Count (Integer) and Month (String).
+  2) On the same process diagram as step 1, create a complex business object and name it ReportingData.  Add two parameters called count (Integer) and month (String).
 
   3)  Under toolkits, add the Dashboard dependency.
+
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ToolKit.jpg)
 
   4) Create a new Heritage Human Service and create the following variables:
 
