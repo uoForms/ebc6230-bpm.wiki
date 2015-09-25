@@ -101,18 +101,20 @@ The script should now look like:
 
   9) Insert a Chart onto the coach.  Ensure the following configurations are set:
 
-![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ChartConfig.jpg)
-
-![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/CoachConfig1.jpg)
-
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/CoachConfig2.jpg)
 
-where 
-a) plotType=Vertical Bar Plot
-b) displayhorizontalAxis is checked
-c) horizontalAxisTitle = Month
-d) displayVerticalAxis is checked
-e) verticalAxisTitle = Total
+under Display options, select plots and use the following settings:
+
+
+  a) plotType=Vertical bar plot
+
+  b) displayhorizontalAxis is checked
+
+  c) horizontalAxisTitle = Month
+
+  d) displayVerticalAxis is checked
+
+  e) verticalAxisTitle = Total
 
 
 
@@ -128,13 +130,20 @@ Your Human Heritage Service should now look like this:
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/OverviewTabHeritageInterface.jpg)
 
+
 11)  Select the Process App Setttings dropdown and configure the environment variables as shown below:
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ProcessApp.jpg)
 
-Key:JNDI_PerformanceDB
-Default: jdbc/PerformanceDB
-Development: jdbc/PerformanceDB
+Configuration settings:
+
+
+  Key:JNDI_PerformanceDB
+
+  Default: jdbc/PerformanceDB
+
+  Development: jdbc/PerformanceDB
+
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ChartProcessAppSettings.jpg)
 
