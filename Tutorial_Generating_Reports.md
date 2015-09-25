@@ -74,13 +74,20 @@ Custom reports allow the user to capture information that is tailored to the met
 var chartData = [];
 for (var i=0; i &lt; tw.local.SQLResult.listLength; i++) {
         chartData[i] = {                    
-                    "name": "" + tw.local.SQLResult[i].Month,
-                    "value": tw.local.SQLResult[i].Count
+                    "name": "" + tw.local.SQLResult[i].month,
+                    "value": tw.local.SQLResult[i].count
                };
         }
 
 tw.local.ChartData.plots[0].series[0].data=chartData;
 </code></pre>
+
+
+The script should now look like:
+
+ ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/BuildChartData.jpg)
+</p>
+
 
 
   7) On the Human Service, insert a coach and name it Dashboard Report.  At this point, the Human Service diagram should look like:<p>
@@ -89,19 +96,45 @@ tw.local.ChartData.plots[0].series[0].data=chartData;
 
   8) On the filter menu, within the Coach, enable the Dashboard view.
 
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/Dashboard.jpg)
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/CoachFilter.jpg)
 
   9) Insert a Chart onto the coach.  Ensure the following configurations are set:
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ChartConfig.jpg)
 
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/CoachConfig1.jpg)
 
-  10) On the overview tab of the Human Heritage Service, expose the Dashboard in the portal as illustrated below:
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/CoachConfig2.jpg)
 
+where 
+a) plotType=Vertical Bar Plot
+b) displayhorizontalAxis is checked
+c) horizontalAxisTitle = Month
+d) displayVerticalAxis is checked
+e) verticalAxisTitle = Total
+
+
+
+  10) On the overview tab of the Human Heritage Service, select the following configurations in order to expose the Dashboard in the portal:
+
+Expose to:
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/OverviewConfig1.jpg)
+
+Expose as:
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/OverviewConfig2.jpg)
+
+Your Human Heritage Service should now look like this:
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/OverviewTabHeritageInterface.jpg)
 
 11)  Select the Process App Setttings dropdown and configure the environment variables as shown below:
+
+![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ProcessApp.jpg)
+
+Key:JNDI_PerformanceDB
+Default: jdbc/PerformanceDB
+Development: jdbc/PerformanceDB
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ChartProcessAppSettings.jpg)
 
