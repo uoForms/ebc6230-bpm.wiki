@@ -5,7 +5,7 @@ Winter Semester 2016
 * First Lecture: Friday, February 26
  
 ## Office Hours: 
-* Prof. **Liam PEYTON** SITE 5-074 Wednesday 13:00 – 14:30 Email: lpeyton@site.uottawa.ca
+* **Prof. Liam PEYTON** SITE 5-074 Wednesday 13:00 – 14:30 Email: lpeyton@site.uottawa.ca
 * **Hao HAN** SITE 4-010 Wednesday 11:30 – 13:00 Email: hao.han@uottawa.ca 
 
 
