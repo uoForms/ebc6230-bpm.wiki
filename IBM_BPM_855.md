@@ -72,7 +72,7 @@ Once launched, the IBPM PD will ask for authentication information with a userid
 
 Note: With successful login, you will observe that the currently logged in user is shown in the title of the window.
 
-Note: In case you cannot download/login to Process Designer, kindly send an email to 'kmall093@uottawa.ca'.
+Note: In case you cannot download/login to Process Designer, kindly send an email to 'hao.han@uottawa.ca'.
 
 
 ## Process Designer Interface ##
