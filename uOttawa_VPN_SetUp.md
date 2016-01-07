@@ -7,9 +7,6 @@
 
 If you have other (non-Cisco) VPN or Hotspot shield software (like Connectify, HotSpot Shield etc), the uOttawa Cisco VPN might not work. There is no single solution, success may vary.
 
-**If your computer is running on Windows 8 or Windows 10, the current version of uOttawa VPN might need special configuration. Please refer to this link in addition to the tutorials below:[http://www.gleescape.com/posts/2917](http://www.gleescape.com/posts/2917)**
-
-
   * Download the appropriate (32/64 bit) uOttawa VPN setup zip file from the following links and save it to your computer.
   * i) [uOttawa VPN Client (32-bit)](http://oslerbpm.site.uottawa.ca/vpnclient32_5007.zip)
   * ii) [uOttawa VPN Client (64-bit)](http://oslerbpm.site.uottawa.ca/vpnclient64_5007.zip)
