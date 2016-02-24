@@ -4,18 +4,16 @@
 
   * List of Groups
 
-|   **Group**   |    **Group Leader**    |   **User Name**   | **Password** |
-|:--------------|:-----------------------|:------------------|:-------------|
-| group1 | Olufemi Ebenezer Adeniyi| student1 |  |
-| group2 | Zohaib Ali | student2  |   |
-| group3 | Akhere Areghan | student3 |   |
-| group4 | Zohaib Dhuka | student4 |  |
-| group5 | Hao Han | student5 |   |
-| group6 | Patrique Legault | student6  |  |
-| group7 | Hanif Pir Muhammad | student7 |  |
-| group8 | Mohamad Safie | student8 |  |
-| group9 | Huixu Shao | student9 |  |
-| group10 | Kaifan Zhu | student10 |  |
+|   **Group**   |    **Group Leader**    |   **Group Members**   |   **User Name**   | **Password** |
+|:--------------|:-----------------------|:----------------------|:------------------|:-------------|
+| group1 | Neha	Aggarwal | Janet Audu, Anees Shahzad, Majedah Turkstani | student1 |  |
+| group2 | Rana	Bahmid | Sunita	Joshua, Onyekachukwu Kingsley Obijiaku, Péter Bence Valentovics | student2  |   |
+| group3 | Armaan Dhir | Himanshu Mishra, Aminuzzaman Sikder | student3 |   |
+| group4 | Kartik Goyal | Dagiijanchiv	Jamts, Nabin Subedi | student4 |  |
+| group5 | Chandan Kalra | Emem Aloysius Etok, Shruthi Madhurika Naomi, Daoyang	Xiao | student5 |   |
+| group6 | Shilpita, Mukherjee | Eseoghene Djetore, Nishanth Thiagarajan | student6  |  |
+| group7 | Kawthar Oluwatosin Oguntoke | Akosua	Asamoah, Olamide Aishat	Oyewole | student7 |  |
+| group8 | Aboulfazl Safaei | Adel Alrefay, Mo Zhang, Eric Zhou | student8 |  |
 
 
 To do Assignment 1, 2, 3 and project, each student must use his assigned users:
