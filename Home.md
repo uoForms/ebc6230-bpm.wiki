@@ -5,8 +5,8 @@ Winter Semester 2016
 * First Lecture: Friday, February 26
  
 ## Office Hours: 
-* **Prof. Liam PEYTON** | SITE 5-074 | Office Hours: Wednesday 11:30 – 13:00 | Email: lpeyton@site.uottawa.ca
-* **Hao HAN** | SITE 4-010 | Office Hours: Friday 13:00 - 16:00 | Email: hao.han@uottawa.ca
+* **Prof. Liam Peyton** | SITE 5-074 | Office Hours: Wednesday 11:30 – 13:00 | Email: lpeyton@site.uottawa.ca
+* **Hao Han** | SITE 4-010 | Office Hours: Friday 13:00 - 16:00 | Email: hao.han@uottawa.ca
 
 ## Computer Lab:
 * **SITE 0110 (Floor 0)**  
