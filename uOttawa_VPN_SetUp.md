@@ -29,6 +29,6 @@ If you have other (non-Cisco) VPN or Hotspot shield software (like Connectify, H
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/uovpn5.png)
 
-  * When prompted, use your student number and your Infoweb password in **UPPERCASE** to connect
+  * When prompted, use the username and password given to you to connect
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/uovpn6.png)
