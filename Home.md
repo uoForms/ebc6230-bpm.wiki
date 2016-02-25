@@ -5,12 +5,14 @@ Winter Semester 2016
 * First Lecture: Friday, February 26
  
 ## Office Hours: 
-* **Prof. Liam PEYTON** | SITE 5-074 | Office Hours: TBD | Email: lpeyton@site.uottawa.ca
-* **Hao HAN** | SITE 4-010 | Office Hours: TBD | Email: hao.han@uottawa.ca
+* **Prof. Liam PEYTON** | SITE 5-074 | Office Hours: Wednesday 11:30 – 13:00 | Email: lpeyton@site.uottawa.ca
+* **Hao HAN** | SITE 4-010 | Office Hours: Friday 13:00 - 16:00 | Email: hao.han@uottawa.ca
 
 ## Computer Lab:
-* **SITE 0110**
-[Information about SITE 0110](http://www.site.uottawa.ca/local/infolabos/schedule/ste0110.shtml)  
+* **SITE 0110 (Floor 0)**  
+  * Need a SITE account to use the computer.
+  * Normally opens from 6 am to midnight, 7 days a week.
+  * [More information about SITE 0110](http://www.site.uottawa.ca/local/infolabos/schedule/ste0110.shtml)  
 
 
 <p>The wiki project is the university Course material for Business Process Management (EBC 6230). The course introduces business process modelling concepts by offering hands on experience to the students on the business process tool- IBM’ Business Process Manager (version 8.5.5). 
