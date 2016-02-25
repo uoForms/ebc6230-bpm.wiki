@@ -8,7 +8,7 @@ Winter Semester 2016
 * **Prof. Liam PEYTON** | SITE 5-074 | Office Hours: TBD | Email: lpeyton@site.uottawa.ca
 * **Hao HAN** | SITE 4-010 | Office Hours: TBD | Email: hao.han@uottawa.ca
 
-## Student Lab:
+## Computer Lab:
 * **SITE 0110**
 [Information about SITE 0110](http://www.site.uottawa.ca/local/infolabos/schedule/ste0110.shtml)  
 
