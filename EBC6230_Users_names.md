@@ -11,7 +11,7 @@
 | group3 | Akhere Areghan | Zohaib Ali, Mohamad Safie, Nizar Younes | student3 |
 | group4 | Armaan Dhir | Himanshu Mishra, Akosua Asamoah, Emem Aloysius Etok | student4 |
 | group5 | Kartik Goyal | Dagiijanchiv	Jamts, Nabin Subedi, Taiwo Adeife | student5 |
-| group6 | Chandan Kalra | Shruthi Madhurika Naomi, Daoyang Xiao | student6 |
+| group6 | Chandan Kalra | Shruthi Madhurika Naomi, Daoyang Xiao, Rubina Lakhani | student6 |
 | group7 | Shilpita Mukherjee | Eseoghene Djetore, Nishanth Thiagarajan | student7  |
 | group8 | Kawthar Oluwatosin Oguntoke | Aminuzzaman Sikder, Olamide Aishat Oyewole | student8 |
 | group9 | Aboulfazl Safaei | Adel Alrefay, Mo Zhang, Eric Zhou | student9 |
