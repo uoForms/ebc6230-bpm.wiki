@@ -11,7 +11,7 @@ Winter Semester 2016
 ## Computer Lab:
 * **SITE 0110 (Floor 0)**  
   * Need a SITE account to use the computer.
-  * Normally opens from 6 am to midnight, 7 days a week.
+  * Normally open from 6 am to midnight, 7 days a week.
   * [More information about SITE 0110](http://www.site.uottawa.ca/local/infolabos/schedule/ste0110.shtml)  
 
 
