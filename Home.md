@@ -9,7 +9,7 @@ Winter Semester 2016
 * **Hao Han** | STE 4010 | Fri. 13:00 - 16:00 | Email: hao.han@uottawa.ca
 
 ## Computer Lab:
-* **SITE 0110 (Floor 0)**  
+* **SITE 0110 (Level 0)**  
   * Need a SITE account to use the computer.
   * Normally open from 6 am to midnight, 7 days a week.
   * [More information about SITE 0110](http://www.site.uottawa.ca/local/infolabos/schedule/ste0110.shtml)  
