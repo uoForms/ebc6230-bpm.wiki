@@ -6,7 +6,7 @@ Winter Semester 2016
  
 ## Office Hours: 
 * **Prof. Liam Peyton** | STE 5074 | Wed. 11:30 – 13:00 | Email: lpeyton@uottawa.ca
-* **Hao Han** | STE 4010 | Fri. 13:00 - 16:00 | Email: hao.han@uottawa.ca
+* **Hao Han** | STE 4010 | Fri. 14:00 - 16:00 | Email: hao.han@uottawa.ca
 
 ## Computer Lab:
 * **SITE 0110 (Level 0)**  
