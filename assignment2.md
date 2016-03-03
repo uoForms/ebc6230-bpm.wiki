@@ -68,7 +68,15 @@ Kindly email the TA cc'ing professor the following details on completion of the 
   * Process App Name
   * Process Name
 
+### Rubrics ###
+**It is at your discretion to check if requirements below are met or not. Please read the assignment and understand that. TA would not pre-check the Process App.**
 
+1. Process model is well and clearly defined.
+2. User interface forms are properly designed.
+3. Variables should have proper naming conventions, types, scopes (read all related articles carefully).
+4. Variables are correctly used and mapped (including in process apps and web service operations).
+5. All web services are properly used.
+6. Process can be executed from both Process Designer and Web Portal by right users
 
 ### Related tutorials ###
 
