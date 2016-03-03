@@ -69,7 +69,7 @@ Kindly email the TA cc'ing professor the following details on completion of the 
   * Process Name
 
 ### Rubrics ###
-**It is at your discretion to check if requirements below are met or not. Please read the assignment and understand that. TA would not pre-check the Process App.**
+**It is at your discretion to check if requirements below are met or not. Please read the assignment and understand that. TA would not pre-check the Process App from now on.**
 
 1. Process model is well and clearly defined.
 2. User interface forms are properly designed.
