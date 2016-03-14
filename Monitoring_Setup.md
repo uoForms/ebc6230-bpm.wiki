@@ -50,18 +50,17 @@ This time, instead of creating a new tracking group, select the tracking group t
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/SelectTrackingGroup.jpg)
 
 
-**Step 6**: Create a timing interval that will capture the duration of time that elapses between the two tracking events (ex. SubmitRequest and Approved) when the process is executed.  As shown below, create a new timing by selecting timing interval under the Performance option.  Name it TimingIntervalForSubmissions.
+**Step 6**: Create 2 timing intervals that will capture the duration of time that elapses between the two tracking events (ex. SubmitRequest and Approved) when the process is executed.  As shown below, create a new timing by selecting timing interval under the Performance option.  Name it TimeForApprovedRequests.
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/CreateTimeInterval.jpg)
 
-To configure the Timing Interval, under "Start Points", hit the neAdd button and select "SubmitRequest":
+![](https://cloud.githubusercontent.com/assets/8948082/13732604/df0e171e-e95c-11e5-9171-0efca4ed7998.png)
 
-![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/ConfigureTimingInt.jpg)
+Do the same thing and create a TimeForRejectedRequests Timing Interval as well.
 
-Complete this step by configuring the "End Points", as shown below:
+![](https://cloud.githubusercontent.com/assets/8948082/13732606/ebf2c434-e95c-11e5-9ff2-aec1e30d2b2f.png)
 
-![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/TI_Start.jpg)
-
+Save it.
 
 **Step 7**: The final step is the upload the tracking definitions that were just created to the database.  This is accomplished by selecting File/Upload Tracking Definitions as illustrated below:
 
