@@ -4,6 +4,8 @@ Dashboards or progress reports are used to represent, graphically, the current s
   * The first is through configuration settings that expose the business process model execution results to the Portal.  This is functionality that is built into the tool and no customisation is necessary.  The steps required to configure the built in reports can be found in the <a href="https://github.com/uoForms/ebc6230-bpm/wiki/Tutorial_Generating_Reports#Box"> Out of the Box </a> section of this Tutorial.
   * The second is through customisation.  This method requires that measurement points be defined on the process model.  These serve to capture custom information used to generate reports.  The steps required to capture custom information are described in the following tutorial:  <a href="Monitoring_Setup">Monitoring</a>.  The <a href="https://github.com/uoForms/ebc6230-bpm/wiki/Tutorial_Generating_Reports#Custom"> Custom Reports </a> section of this Tutorial explains how to create custom reports that can be exposed through the Portal.
 
+**For Assignment 3 and Project, only Out of the Box reports are used.**
+
 
 ----------
 <a name="Box"> </a>
@@ -29,4 +31,9 @@ On the overview tab, select which users will be able to view the dashboard repor
   3) Clicking on the name of the business process will generate a process performance dashboard report.  This report is a summary of the process instances that have been executed.
 
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/OutOfBoxReport2.jpg)
+
+
+  4) At the bottom of the report, you will be able to see bar charts showing the 2 timing intervals you defined.
+
+![](https://cloud.githubusercontent.com/assets/8948082/13763237/1d246d3c-ea1b-11e5-9f36-1d0d0d884ed6.png)
 
