@@ -20,38 +20,6 @@ The goal of monitoring the Assignment(3) Part(A) business process will be to det
         Output parameter: List of AverageDurations 
 
 
- 3) On the Human Service, the script 'Build Chart Data' needs to have the following code inserted:
-<pre><code>tw.local.ChartData={
-    plots: [
-        {
-            series:[
-                {
-                    label: "Request submission results",
-                    data: []
-                 }
-             ]
-          }
-       ]
-  };
-   
-     
-var chartData = [];
- chartData[0] = {                    
-                    "name": "" + "Approved",
-                    "value": tw.local.SQLResultSet[0].approved
-               };
-               
-  chartData[1] = {                    
-                  "name": "" + "Rejected",
-                  "value": tw.local.SQLResultSet[0].rejected
-               };   
-      
-      
-tw.local.ChartData.plots[0].series[0].data=chartData; 
-</code></pre>
+ 3) Follow the tutorial [https://github.com/uoForms/ebc6230-bpm/wiki/Tutorial_Generating_Reports](Generating Reports) to create an out-of-the-box report. It takes only 10 minutes and you will see the bar chart!
 
------------------------------
-
-The dashboard report is illustrated below:
-
-![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/SubmissionDurations.jpg)
+![Quickforms Diagram](https://cloud.githubusercontent.com/assets/8948082/13763237/1d246d3c-ea1b-11e5-9f36-1d0d0d884ed6.png)
