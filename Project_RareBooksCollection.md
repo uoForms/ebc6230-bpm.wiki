@@ -123,7 +123,7 @@ Above operations are the must-use operations, which means you should use all the
 
   * Browsing books- getAvailableRareBooks
   * Obtaining student details- getStudentDetails
-  * To check if the user is blocked or unblocked - getUserStatus
+  * To check if the user is blocked or unblocked - getStatusOfStudentAccount
   * After successful borrow of book, to mark the book as borrowed and also to block the user from borrowing another book- setBorrowedRareBookStatusToBorrowed
   * To obtain details of the borrowed book- getBorrowedRareBookOfStudent
   * On returning the book- setReturnedRareBookStatusToAvailable
