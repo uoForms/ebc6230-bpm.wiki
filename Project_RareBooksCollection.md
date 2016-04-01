@@ -154,38 +154,9 @@ Above operations are the must-use operations, which means you should use all the
 
 --------------------------------------------------------
 
-## B. Process Monitoring Prerequisites ##
+## B. Process Monitoring Requirements ##
 
-  1. Create a business object having 3 parameters.
-
-  Business Object: ReturnedBookStatus
-
-  Parameters:
-
-    CountWithoutFine (Integer)
-
-    CountWithFine (Integer)
-
-    CountLost (Integer)
-
-
-## Provided: ##
-Use the provided Webservice to retrieve the data required to produce the dashboard report.
-
-
-### WSDL: ###
-https://bpm2.site.uottawa.ca:9443/teamworks/webservices/RBC/EBC6230Project_RareBookCollection.tws?WSDL
-
-Use the following Webservice operation to construct the dashboard report:  
-
-  * ### getRareBookReturnTotals ###
-
-  This WS operation returns the total number of rare books that have been returned without a fine, with a fine and those that have been reported lost. The o/p is of ReturnedBookStatus type list.
-
-
-
-
-
+Display the average duration of returned books and lost books (start point: book is borrowed; end point: book is returned/reported lost).
 
 
 
