@@ -73,11 +73,3 @@ At this point, if the user owes fine on this returned book, he needs to pay the 
 
 > (ii) In case the student makes partial payment, an error message should be displayed as shown in the screenshot below.
 ![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/2tYkT8T.jpg)
-
----------------------------
-
-## Dashboard Report ##
-
-The Dashboard report required for this project is shown below:
-
-![Quickforms Diagram](https://github.com/uoForms/ebc6230-bpm/wiki/images/RareBookReport.jpg)
