@@ -29,7 +29,7 @@ The requirements are as follows:
 
 > g.  If all money owed has been paid, and the rare book has been returned or reported lost, then the student is allowed to borrow another rare book (i.e. start over at step 2).
 
-2) Process monitoring should produce a dashboard showing the total number of rare books that have been returned without a fine, with a fine or reported lost.
+2) Process monitoring should produce a dashboard showing average duration of returned books, and average duration of lost books.
 
 ## A. Process Prerequisites ##
 
@@ -171,5 +171,4 @@ Display the average duration of returned books and lost books (start point: book
   * [Tutorial: Monitoring](Monitoring_Setup)
   * [Tutorial: Dashboard Reporting](Tutorial_Generating_Reports)
   
-
 
