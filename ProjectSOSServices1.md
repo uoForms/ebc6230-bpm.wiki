@@ -150,6 +150,7 @@ The operation also adds the fine in the Lib\_Transaction table.
 https://bpm2.site.uottawa.ca:9443/teamworks/webservices/DBR/dataBaseResets.tws?WSDL
 
 Operation Name: resetDataBase
+
 Input: userName (String)
 
 This web service reset the status of user account UNCONDITIONALLY. Please use it only for debugging purposes.
