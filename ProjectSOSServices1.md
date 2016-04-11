@@ -68,7 +68,7 @@ The operation however does not unblock the user account.
 
 
 ### allowUserToBorrowAgain ###
-  * Description: This operation unblocks the user account.
+  * Description: This operation unblocks the user account. Condition: the student has no fine and the book has a returned date.
   * Inputs: input1: username (STRING)
 > > Eg: student4
 > > Input2: libraryItems (Business Object: LibraryItem;  Is List: Yes)
@@ -142,3 +142,14 @@ The operation also adds the fine in the Lib\_Transaction table.
   * To add $10 fine- add10FineForBookDue
   * To unblock the user after the book is returned- allowUserToBorrowAgain
   * To set fine to 0- setFineTo0
+
+
+WSDL for debugging only
+
+
+https://bpm2.site.uottawa.ca:9443/teamworks/webservices/DBR/dataBaseResets.tws?WSDL
+
+Operation Name: resetDataBase
+Input: userName (String)
+
+This web service reset the status of user account UNCONDITIONALLY. Please use it only for debugging purposes.
