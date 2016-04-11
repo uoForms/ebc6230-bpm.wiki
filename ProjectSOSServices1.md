@@ -144,7 +144,7 @@ The operation also adds the fine in the Lib\_Transaction table.
   * To set fine to 0- setFineTo0
 
 
-WSDL for debugging only
+## WSDL for debugging only ##
 
 
 https://bpm2.site.uottawa.ca:9443/teamworks/webservices/DBR/dataBaseResets.tws?WSDL
